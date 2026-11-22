@@ -4680,7 +4680,7 @@
 						}
 					],
 					"tech_level": "8",
-					"points": 2,
+					"points": 4,
 					"defaulted_from": {
 						"type": "dx",
 						"modifier": -4,
@@ -4689,8 +4689,8 @@
 						"points": -8
 					},
 					"calc": {
-						"level": 13,
-						"rsl": "DX+1"
+						"level": 14,
+						"rsl": "DX+2"
 					}
 				},
 				{
@@ -5347,7 +5347,7 @@
 								}
 							],
 							"calc": {
-								"level": 13,
+								"level": 14,
 								"damage": "2d+2 pi"
 							}
 						}
