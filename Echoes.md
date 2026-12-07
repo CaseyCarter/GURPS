@@ -214,11 +214,6 @@ Roommate: Dan Richardson, apt# 437
       * Heal: 3d (8)
     * Weight: 300 lb (3)
 
-  * Intercom (TRPM45): 1x(2+3+10) = 15
-    * Lesser Sense Mind (2)
-    * Duration: 1 hour (3)
-    * Range 100 yards (10)
-
   * Cosmic Pockets: 3x(5+21+3+11) = 120
     * Greater Control Crossroads (5)
       * Altered Trait: Lifting ST +12 (Payload Only -60%) (3x12x40% = 14.4)
@@ -258,6 +253,26 @@ Roommate: Dan Richardson, apt# 437
     * Weight: 300 lb (3)
     * Duration: 1w (9)
 
+  * Incognito Mode: 3x(2+6+8+5+5+3+9) = 114
+    Imbues the target with a toggleable localized perimeter field
+    * Lesser Sense Energy (2)
+      Senses visible light incident on the perimeter
+    * Lesser Create Mind (6)
+      Relays visuals of the sensed light directly into the target's visual cortex
+    * Greater Transform Energy (8)
+      Temporarily converts photons of infra-red and visible light into magitrons as they transit the perimeter field
+    * Lesser Destroy Energy (5)
+      Dampens infra-red, visible light, and audio signals generated inside the field
+    * Lesser Control Magic (5)
+      Enables the target to toggle any of the aforementioned effects on and off
+    * Weight: 300 lb (3)
+    * Duration: 1w (9)
+
+  * Intercom (TRPM45): 1x(2+3+10) = 15
+    * Lesser Sense Mind (2)
+    * Duration: 1 hour (3)
+    * Range 100 yards (10)
+
   * Speed Hax: 3x(3+20+3+9) = 105
     * Greater Strengthen Mind (3)
       * Altered Trait: Altered Time Rate 1 (100x1x20% = 20)
@@ -273,21 +288,6 @@ Roommate: Dan Richardson, apt# 437
         * Breakable (DR 2, Machine, SM -7/-8) -30%
         * Can Be Stolen (QC ST or DX) -30%
         * Corrupting 2 -20%
-    * Weight: 300 lb (3)
-    * Duration: 1w (9)
-
-  * Incognito Mode: 3x(2+6+8+5+5+3+9) = 114
-    Imbues the target with a toggleable localized perimeter field
-    * Lesser Sense Energy (2)
-      Senses visible light incident on the perimeter
-    * Lesser Create Mind (6)
-      Relays visuals of the sensed light directly into the target's visual cortex
-    * Greater Transform Energy (8)
-      Temporarily converts photons of infra-red and visible light into magitrons as they transit the perimeter field
-    * Lesser Destroy Energy (5)
-      Dampens infra-red, visible light, and audio signals generated inside the field
-    * Lesser Control Magic (5)
-      Enables the target to toggle any of the aforementioned effects on and off
     * Weight: 300 lb (3)
     * Duration: 1w (9)
 
