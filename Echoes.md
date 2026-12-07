@@ -191,9 +191,16 @@ Roommate: Dan Richardson, apt# 437
   |  +1       |       +10 |
 
 ## Spellbook:
-  * Minor Heal (at most 2d HP, any amount of FP): 1x(4+4+3) = 11
+  * Minor Heal (at most 2d HP): 1x(4+4+3) = 11
     * Lesser Restore Body (4)
-      * Heal: 2d (4)
+      * Refill HP
+    * Healing: 2d (4)
+    * Weight: 300 lb (3)
+
+  * Destress (any amount): 1x(4+4+3) = 11
+    * Lesser Restore Body (4)
+      * Refill FP
+    * Heal: 2d (4)
     * Weight: 300 lb (3)
 
   * Skill boost template: 1x(5+1+4) = 10
