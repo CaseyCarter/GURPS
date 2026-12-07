@@ -4550,6 +4550,28 @@
 			"name": "Combat",
 			"children": [
 				{
+					"id": "sJmoXAA4rtFcpPs7y",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "slFkOhWAAPF7DTJRe"
+					},
+					"name": "Fast-Draw",
+					"reference": "B194,MA56",
+					"tags": [
+						"Combat",
+						"Ranged Combat",
+						"Weapon"
+					],
+					"specialization": "Pistol",
+					"difficulty": "dx/e",
+					"points": 1,
+					"calc": {
+						"level": 12,
+						"rsl": "DX+0"
+					}
+				},
+				{
 					"id": "sBWirifN_dA_NKfmu",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
