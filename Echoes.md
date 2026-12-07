@@ -219,11 +219,12 @@ Roommate: Dan Richardson, apt# 437
     * Weight: 300 lb (3)
     * Duration: 1 month (11)
 
-  * Comlink: 3x(2+12+3+9) = 69
+  * Comlink: 3x(2+12+2+3+9) = 75
     * Greater Sense Mind (2)
       * Altered Trait: Telesend (30x40% = 12)
         * Breakable (DR 2, Machine, SM -7/-8) -30%
         * Can Be Stolen (QC ST or DX) -30%
+    * AoE 2y (2)
     * Weight: 300 lb (3)
     * Duration: 1w (9)
 
