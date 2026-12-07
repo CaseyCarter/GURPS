@@ -206,7 +206,7 @@ Roommate: Dan Richardson, apt# 437
   * Skill boost template: 1x(5+1+4) = 10
     * Lesser Control Chance (5)
     * Duration: 10 minutes (1)
-    * Bestows a (Bonus or Penalty): e.g. +3 Guns/Pistol Narrow (4)
+    * Bestows a (Bonus or Penalty): e.g. +3 Guns (Pistol) Narrow (4)
 
 ### WIP Spells:
   * Major Healing (more than 2d): 3x(4+8+3) = 45
