@@ -299,6 +299,10 @@ Roommate: Dan Richardson, apt# 437
 ### Prepared spells:
   * Conditionals:
   * Charms:
-    * Make healing pills
+    * Make healing pills!
 
 ## Notes and tracking:
+* Energy:
+
+* Willow handed me a full-auto converted AR-15 that is now empty. I hid it under a dumpster in an alley in the city.
+* Renee and Willow are heading to Kirkland. Wesley will find a new place in the city. Renee will talk to Harvey (the Kirkland leader).
