@@ -215,7 +215,8 @@ Roommate: Dan Richardson, apt# 437
     * Healing: 3d (8)
     * Weight: 300 lb (3)
 
-  * Cosmic Pockets: 3x(5+21+3+11) = 120
+  * Cosmic Pockets: 3x(5+15+6+3+11) = 120
+    Allows the caster to move items in and out of extradimensional storage.
     * Greater Control Crossroads (5)
       * Altered Trait: Lifting ST +12 (Payload Only -60%) (3x12x40% = 14.4)
       * Altered Trait: Payload 4 (Cosmic: Extradimensional +50%) (1x4x150% = 6)
