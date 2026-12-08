@@ -247,6 +247,7 @@ Roommate: Dan Richardson, apt# 437
     * Duration: 1w (9)
 
   * Aimbot: 1x(3+4+3+4+3+4+3+4+3+5+3+25+3+9) = 76
+    Greatly enhances the target's combat reflexes.
     * Lesser Strengthen Body (3)
       * Bestows a Bonus: +3 to Innate Attack (Projectile) (4)
     * Lesser Strengthen Body (3)
