@@ -200,7 +200,7 @@ Roommate: Dan Richardson, apt# 437
   * Destress: 1x(4+4+3) = 11
     Refills FP.
     * Lesser Restore Body (4)
-    * Heal: 2d (4)
+    * Healing: 2d (4)
     * Weight: 300 lb (3)
 
   * Skill boost template: 1x(5+1+4) = 10
