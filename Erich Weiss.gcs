@@ -3206,6 +3206,18 @@
 					"cost_adj": "-20%"
 				},
 				{
+					"id": "mbQbLqlBVXsNloYgK",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "m5vBEj5oOWHyzBVRr"
+					},
+					"name": "Gadget Limitations - Breakable (Machine)",
+					"reference": "B117",
+					"local_notes": "If the object is a machine that can break down",
+					"cost_adj": "-5%"
+				},
+				{
 					"id": "mPxMfVCkWH3iLzaSf",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
@@ -3216,6 +3228,18 @@
 					"reference": "B117",
 					"local_notes": "-7 or -8",
 					"cost_adj": "-5%"
+				},
+				{
+					"id": "mE3ekFdeeHF6ZbSHF",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "maM66XUPf48q05UWS"
+					},
+					"name": "Can be Stolen",
+					"reference": "B117",
+					"local_notes": "Win QC",
+					"cost_adj": "-30%"
 				}
 			],
 			"children": [
@@ -3237,7 +3261,7 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 23,
+						"points": 12,
 						"level": 3,
 						"current_level": 3
 					}
@@ -3273,12 +3297,12 @@
 					"userdesc": "Software assist (Smart Phone)",
 					"base_points": 40,
 					"calc": {
-						"points": 30
+						"points": 16
 					}
 				}
 			],
 			"calc": {
-				"points": 53
+				"points": 28
 			}
 		},
 		{
@@ -3319,49 +3343,6 @@
 			"base_points": -5,
 			"calc": {
 				"points": -7
-			}
-		},
-		{
-			"id": "tIRWRxfJB7JSDTesK",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Traits.adq",
-				"id": "tLx7cgxRuxXHqkcb5"
-			},
-			"name": "Delusion (@Belief@)",
-			"reference": "B130",
-			"tags": [
-				"Disadvantage",
-				"Mental"
-			],
-			"userdesc": "Aliens or magical disguise? :shrug: we may never know.",
-			"replacements": {
-				"Belief": "Squirrel assassins"
-			},
-			"modifiers": [
-				{
-					"id": "m6gESlCllalC1oQzN",
-					"name": "Minor",
-					"reference": "B130",
-					"cost_adj": "-5",
-					"disabled": true
-				},
-				{
-					"id": "meCYKSnRJgRRcXwwe",
-					"name": "Major",
-					"reference": "B130",
-					"cost_adj": "-10"
-				},
-				{
-					"id": "mM1iqMUAghKfNJjUA",
-					"name": "Severe",
-					"reference": "B130",
-					"cost_adj": "-15",
-					"disabled": true
-				}
-			],
-			"calc": {
-				"points": -10
 			}
 		},
 		{
@@ -4569,6 +4550,53 @@
 			"name": "Combat",
 			"children": [
 				{
+					"id": "sJmoXAA4rtFcpPs7y",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "slFkOhWAAPF7DTJRe"
+					},
+					"name": "Fast-Draw",
+					"reference": "B194,MA56",
+					"tags": [
+						"Combat",
+						"Ranged Combat",
+						"Weapon"
+					],
+					"specialization": "Pistol",
+					"difficulty": "dx/e",
+					"points": 1,
+					"calc": {
+						"level": 12,
+						"rsl": "DX+0"
+					}
+				},
+				{
+					"id": "s5ImLFf6Mvcaq4JAl",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "s5xh6bANmCGbYersa"
+					},
+					"name": "Fast-Draw",
+					"reference": "B194,MA56",
+					"tags": [
+						"Combat",
+						"Ranged Combat",
+						"Weapon"
+					],
+					"replacements": {
+						"Specialization": "Smartphone"
+					},
+					"specialization": "@Specialization@",
+					"difficulty": "dx/e",
+					"points": 1,
+					"calc": {
+						"level": 12,
+						"rsl": "DX+0"
+					}
+				},
+				{
 					"id": "sBWirifN_dA_NKfmu",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
@@ -4699,7 +4727,7 @@
 						}
 					],
 					"tech_level": "8",
-					"points": 2,
+					"points": 4,
 					"defaulted_from": {
 						"type": "dx",
 						"modifier": -4,
@@ -4708,8 +4736,51 @@
 						"points": -8
 					},
 					"calc": {
-						"level": 13,
-						"rsl": "DX+1"
+						"level": 14,
+						"rsl": "DX+2"
+					}
+				},
+				{
+					"id": "stDO7vP2yMTFznUWH",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sJvwPKtI422-KNEiv"
+					},
+					"name": "Innate Attack",
+					"reference": "B201",
+					"tags": [
+						"Combat",
+						"Ranged Combat",
+						"Weapon"
+					],
+					"specialization": "Projectile",
+					"difficulty": "dx/e",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"modifier": -2
+						}
+					],
+					"points": 4,
+					"defaulted_from": {
+						"type": "dx",
+						"modifier": -4,
+						"level": 8,
+						"adjusted_level": 8,
+						"points": -8
+					},
+					"calc": {
+						"level": 14,
+						"rsl": "DX+2"
 					}
 				},
 				{
@@ -5366,7 +5437,7 @@
 								}
 							],
 							"calc": {
-								"level": 13,
+								"level": 14,
 								"damage": "2d+2 pi"
 							}
 						}
