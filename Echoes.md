@@ -191,15 +191,15 @@ Roommate: Dan Richardson, apt# 437
   |  +1       |       +10 |
 
 ## Spellbook:
-  * Minor Heal (at most 2d HP): 1x(4+4+3) = 11
+  * Minor Heal: 1x(4+4+3) = 11
+    Refills HP.
     * Lesser Restore Body (4)
-      * Refill HP
     * Healing: 2d (4)
     * Weight: 300 lb (3)
 
-  * Destress (any amount): 1x(4+4+3) = 11
+  * Destress: 1x(4+4+3) = 11
+    Refills FP.
     * Lesser Restore Body (4)
-      * Refill FP
     * Heal: 2d (4)
     * Weight: 300 lb (3)
 
@@ -209,9 +209,10 @@ Roommate: Dan Richardson, apt# 437
     * Bestows a (Bonus or Penalty): e.g. +3 Guns (Pistol) Narrow (4)
 
 ### WIP Spells:
-  * Major Healing (more than 2d): 3x(4+8+3) = 45
+  * Major Healing: 3x(4+8+3) = 45
+    Refills HP.
     * Greater Restore Body (4)
-      * Heal: 3d (8)
+    * Healing: 3d (8)
     * Weight: 300 lb (3)
 
   * Cosmic Pockets: 3x(5+21+3+11) = 120
