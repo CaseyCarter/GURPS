@@ -233,6 +233,7 @@ Roommate: Dan Richardson, apt# 437
     * Duration: 1w (9)
 
   * Ringdown: 3x(6+20+6+3+9) = 132
+    Enables a control tech device to emit a gravitational/space warping attacks.
     * Greater Create Energy (6)
       * Altered Trait: Innate Attack 5d pi++ (8x5x40% = 16)
         * Breakable (DR 2, Machine, SM -7/-8) -30%
