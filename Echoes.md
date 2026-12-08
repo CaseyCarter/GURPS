@@ -283,21 +283,19 @@ Roommate: Dan Richardson, apt# 437
     * Duration: 1 hour (3)
     * Range 100 yards (10)
 
-  * Speed Hax: 3x(3+20+3+9) = 105
+  * Speed Hax: 3x(3+25+3+9) = 120
     * Greater Strengthen Mind (3)
-      * Altered Trait: Altered Time Rate 1 (100x1x20% = 20)
-        * Breakable (DR 2, Machine, SM -7/-8) -30%
-        * Can Be Stolen (QC ST or DX) -30%
-        * Corrupting 2 -20%
+      * Altered Trait: Altered Time Rate 1 (100x1x25% = 25)
+        * Temporary Disadvantage: Paranoia, Phantom Voices -25%
+        * Corrupting 5 -50%
     * Weight: 300 lb (3)
     * Duration: 1w (9)
 
-  * Guzzle Corruption: 3x(4+30+3+9) = 138
+  * Sweet, Sweet Corruption: 3x(4+30+3+9) = 138
     * Greater Restore Body (4)
       * Altered Trait: Regeneration 10HPS (150x20% = 30)
-        * Breakable (DR 2, Machine, SM -7/-8) -30%
-        * Can Be Stolen (QC ST or DX) -30%
-        * Corrupting 2 -20%
+        * Temporary Disadvantage: Paranoia, Phantom Voices -25%
+        * Corrupting 5 -50%
     * Weight: 300 lb (3)
     * Duration: 1w (9)
 
