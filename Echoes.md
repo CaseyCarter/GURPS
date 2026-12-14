@@ -208,8 +208,7 @@ Roommate: Dan Richardson, apt# 437
     * Duration: 10 minutes (1)
     * Bestows a (Bonus or Penalty): e.g. +3 Guns (Pistol) Narrow (4)
 
-### WIP Spells:
-  * Major Healing: 3x(4+8+3) = 45
+  * Major Heal: 3x(4+8+3) = 45
     Refills HP.
     * Greater Restore Body (4)
     * Healing: 3d (8)
@@ -263,6 +262,7 @@ Roommate: Dan Richardson, apt# 437
     * Weight: 300 lb (3)
     * Duration: 1w (9)
 
+### WIP Spells:
   * Incognito Mode: 3x(2+6+8+5+5+3+9) = 114
     Imbues the target with a toggleable localized perimeter field
     * Lesser Sense Energy (2)
