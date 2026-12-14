@@ -1111,10 +1111,10 @@
 		{
 			"attr_id": "hs",
 			"adj": 0,
-			"damage": 20,
+			"damage": 1,
 			"calc": {
 				"value": 20,
-				"current": 0,
+				"current": 19,
 				"points": 0
 			}
 		}
@@ -4980,6 +4980,15 @@
 							}
 						}
 					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tD7XWX4BOft5FLzhi",
+					"name": "Major Heal (conditional)",
+					"local_notes": "Greater Restore Body. Heals 3d at <1 HP.",
+					"switched_on": true,
 					"calc": {
 						"points": 0
 					}
