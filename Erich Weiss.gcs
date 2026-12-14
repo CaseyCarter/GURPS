@@ -2,7 +2,7 @@
 	"file_type": "character",
 	"version": 5,
 	"id": "ADsvlpCkXuQHOt6Ug",
-	"total_points": 222,
+	"total_points": 227,
 	"points_record": [
 		{
 			"when": "2026-11-30T19:52:37-08:00",
@@ -10,7 +10,12 @@
 			"reason": "Session points"
 		},
 		{
-			"when": "2026-11-16T21:17:10-08:00",
+			"when": "2026-11-16T21:17:00-08:00",
+			"points": 5,
+			"reason": "Session points"
+		},
+		{
+			"when": "2026-11-09T21:17:00-08:00",
 			"points": 5,
 			"reason": "Session points"
 		},
