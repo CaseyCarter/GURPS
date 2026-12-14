@@ -2,10 +2,15 @@
 	"file_type": "character",
 	"version": 5,
 	"id": "ADsvlpCkXuQHOt6Ug",
-	"total_points": 227,
+	"total_points": 232,
 	"points_record": [
 		{
-			"when": "2026-11-30T19:52:37-08:00",
+			"when": "2026-12-07T20:15:00-08:00",
+			"points": 5,
+			"reason": "Session points"
+		},
+		{
+			"when": "2026-11-30T19:52:00-08:00",
 			"points": 8,
 			"reason": "Session points"
 		},
@@ -8023,233 +8028,321 @@
 						"extended_value": 1795,
 						"weight": "1.5 lb",
 						"extended_weight": "5.074 lb"
-			}
-		},
-		{
-			"id": "ExVBBTW3NVrmKfq9k",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Equipment.eqp",
-				"id": "E4oQluqzxd4la6m57"
-			},
-			"description": "Holster, Shoulder",
-			"reference": "B289",
-			"local_notes": "Allows use of Holdout, but gives -1 to Fast-Draw.",
-			"tech_level": "5",
-			"tags": [
-				"Weapon and Combat Accessories"
-			],
-			"base_value": "50",
-			"base_weight": "1 lb",
-			"quantity": 1,
-			"equipped": true,
-			"children": [
+					}
+				},
 				{
-					"id": "EnqvJj8IU2HiPc1DK",
+					"id": "ExVBBTW3NVrmKfq9k",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "High Tech/High Tech Equipment.eqp",
-						"id": "eTGci_Oy0WQf0x5go"
+						"path": "Basic Set/Basic Set Equipment.eqp",
+						"id": "E4oQluqzxd4la6m57"
 					},
-					"description": "Glock 17, 9x19mm",
-					"reference": "HT101",
-					"tech_level": "8",
-					"legality_class": "3",
+					"description": "Holster, Shoulder",
+					"reference": "B289",
+					"local_notes": "Allows use of Holdout, but gives -1 to Fast-Draw.",
+					"tech_level": "5",
 					"tags": [
-						"Firearms"
+						"Weapon and Combat Accessories"
 					],
-					"base_value": "600",
-					"base_weight": "2 lb",
-					"weapons": [
-						{
-							"id": "WJm1zVxPkrEwJdxxj",
-							"sv": 1,
-							"damage": {
-								"type": "pi",
-								"base": "2d+2"
-							},
-							"strength": "8",
-							"accuracy": "2",
-							"range": "160/1,800",
-							"rate_of_fire": "3",
-							"shots": "19+1(3)",
-							"bulk": "-2",
-							"recoil": "2",
-							"defaults": [
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Pistol"
-									}
-								},
-								{
-									"type": "dx",
-									"modifier": -4
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Pistol"
-									},
-									"modifier": -2
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Rifle"
-									},
-									"modifier": -2
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Musket"
-									},
-									"modifier": -2
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Shotgun"
-									},
-									"modifier": -2
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Light Machine Gun"
-									},
-									"modifier": -2
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Submachine Gun"
-									},
-									"modifier": -2
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Gun!"
-									}
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Grenade Launcher"
-									},
-									"modifier": -4
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Gyroc"
-									},
-									"modifier": -4
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Guns"
-									},
-									"specialization": {
-										"compare": "is",
-										"qualifier": "Light Anti-Armor Weapon"
-									},
-									"modifier": -4
-								}
-							],
-							"calc": {
-										"level": 17,
-								"damage": "2d+2 pi"
-							}
-						}
-					],
-					"modifiers": [
-						{
-							"id": "fKBtK53gueHTjC9Eu",
-							"name": "Using unloaded stats",
-							"cost": "-32",
-							"weight": "-0.6 lb"
-						}
-					],
+					"base_value": "50",
+					"base_weight": "1 lb",
 					"quantity": 1,
 					"equipped": true,
 					"children": [
 						{
-							"id": "emyFwWWVXVLIF86rZ",
+							"id": "EnqvJj8IU2HiPc1DK",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "High Tech/High Tech Equipment.eqp",
-								"id": "eDpwycU3319jm_aUv"
+								"id": "eTGci_Oy0WQf0x5go"
 							},
-							"description": "9x19mm Parabellum",
-							"reference": "HT176",
+							"description": "Glock 17, 9x19mm",
+							"reference": "HT101",
+							"tech_level": "8",
+							"legality_class": "3",
 							"tags": [
-								"Ammunition",
-								"Warheads"
+								"Firearms"
 							],
-							"base_value": "0.3",
-							"base_weight": "0.026 lb",
+							"base_value": "600",
+							"base_weight": "2 lb",
+							"weapons": [
+								{
+									"id": "WJm1zVxPkrEwJdxxj",
+									"sv": 1,
+									"damage": {
+										"type": "pi",
+										"base": "2d+2"
+									},
+									"strength": "8",
+									"accuracy": "2",
+									"range": "160/1,800",
+									"rate_of_fire": "3",
+									"shots": "19+1(3)",
+									"bulk": "-2",
+									"recoil": "2",
+									"defaults": [
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Pistol"
+											}
+										},
+										{
+											"type": "dx",
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Pistol"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Rifle"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Musket"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Shotgun"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Light Machine Gun"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Submachine Gun"
+											},
+											"modifier": -2
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Gun!"
+											}
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Grenade Launcher"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Gyroc"
+											},
+											"modifier": -4
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Light Anti-Armor Weapon"
+											},
+											"modifier": -4
+										}
+									],
+									"calc": {
+										"level": 17,
+										"damage": "2d+2 pi"
+									}
+								}
+							],
+							"modifiers": [
+								{
+									"id": "fKBtK53gueHTjC9Eu",
+									"name": "Using unloaded stats",
+									"cost": "-32",
+									"weight": "-0.6 lb"
+								}
+							],
 							"quantity": 1,
 							"equipped": true,
+							"children": [
+								{
+									"id": "emyFwWWVXVLIF86rZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "High Tech/High Tech Equipment.eqp",
+										"id": "eDpwycU3319jm_aUv"
+									},
+									"description": "9x19mm Parabellum",
+									"reference": "HT176",
+									"tags": [
+										"Ammunition",
+										"Warheads"
+									],
+									"base_value": "0.3",
+									"base_weight": "0.026 lb",
+									"quantity": 1,
+									"equipped": true,
+									"calc": {
+										"value": 0.3,
+										"extended_value": 0.3,
+										"weight": "0.026 lb",
+										"extended_weight": "0.026 lb"
+									}
+								},
+								{
+									"id": "EbqYEYCbPvAJZ2Y5Q",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "High Tech/High Tech Equipment.eqp",
+										"id": "EeaduNb8xd0rLFpYz"
+									},
+									"description": "Glock 17, 9x19mm 19-round magazine",
+									"reference": "HT100",
+									"local_notes": "Requires 9x19mm Parabellum ammunition",
+									"tech_level": "8",
+									"legality_class": "3",
+									"tags": [
+										"Ammunition",
+										"Magazines",
+										"Pistol"
+									],
+									"base_value": "32.5",
+									"base_weight": "0.21 lb",
+									"quantity": 1,
+									"equipped": true,
+									"children": [
+										{
+											"id": "edbbzdsJJPrm2LQa7",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "High Tech/High Tech Equipment.eqp",
+												"id": "eDpwycU3319jm_aUv"
+											},
+											"description": "9x19mm Parabellum",
+											"reference": "HT176",
+											"tags": [
+												"Ammunition",
+												"Warheads"
+											],
+											"base_value": "0.3",
+											"base_weight": "0.026 lb",
+											"quantity": 19,
+											"equipped": true,
+											"calc": {
+												"value": 0.3,
+												"extended_value": 5.7,
+												"weight": "0.026 lb",
+												"extended_weight": "0.494 lb"
+											}
+										}
+									],
+									"calc": {
+										"value": 32.5,
+										"extended_value": 38.2,
+										"weight": "0.21 lb",
+										"extended_weight": "0.704 lb"
+									}
+								},
+								{
+									"id": "eNGfF7JCqjsSR1pq_",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "High Tech/High Tech Equipment.eqp",
+										"id": "e25SVwK5CumZzie2V"
+									},
+									"description": "Targeting Laser (Sidearm)",
+									"reference": "HT157",
+									"local_notes": "150-yard range. 2xXS/50hrs.",
+									"tech_level": "8",
+									"legality_class": "3",
+									"tags": [
+										"Firearm Accessories"
+									],
+									"base_value": "150",
+									"base_weight": "0.25 lb",
+									"quantity": 1,
+									"equipped": true,
+									"calc": {
+										"value": 150,
+										"extended_value": 150,
+										"weight": "0.25 lb",
+										"extended_weight": "0.25 lb"
+									}
+								}
+							],
 							"calc": {
-								"value": 0.3,
-								"extended_value": 0.3,
-								"weight": "0.026 lb",
-								"extended_weight": "0.026 lb"
+								"value": 568,
+								"extended_value": 756.5,
+								"weight": "1.4 lb",
+								"extended_weight": "2.38 lb"
 							}
 						},
 						{
-							"id": "EbqYEYCbPvAJZ2Y5Q",
+							"id": "EzqPJ-TFkSq2ixx1h",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "High Tech/High Tech Equipment.eqp",
@@ -8268,10 +8361,9 @@
 							"base_value": "32.5",
 							"base_weight": "0.21 lb",
 							"quantity": 1,
-							"equipped": true,
 							"children": [
 								{
-									"id": "edbbzdsJJPrm2LQa7",
+									"id": "eBPRPYxz35cpcSv8L",
 									"source": {
 										"library": "richardwilkes/gcs_master_library",
 										"path": "High Tech/High Tech Equipment.eqp",
@@ -8303,219 +8395,132 @@
 							}
 						},
 						{
-							"id": "eNGfF7JCqjsSR1pq_",
+							"id": "Edknwk8MrUMyskhtq",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
 								"path": "High Tech/High Tech Equipment.eqp",
-								"id": "e25SVwK5CumZzie2V"
+								"id": "EeaduNb8xd0rLFpYz"
 							},
-							"description": "Targeting Laser (Sidearm)",
-							"reference": "HT157",
-							"local_notes": "150-yard range. 2xXS/50hrs.",
+							"description": "Glock 17, 9x19mm 19-round magazine",
+							"reference": "HT100",
+							"local_notes": "Requires 9x19mm Parabellum ammunition",
 							"tech_level": "8",
 							"legality_class": "3",
 							"tags": [
-								"Firearm Accessories"
+								"Ammunition",
+								"Magazines",
+								"Pistol"
 							],
-							"base_value": "150",
+							"base_value": "32.5",
+							"base_weight": "0.21 lb",
+							"quantity": 1,
+							"children": [
+								{
+									"id": "eNC65X3mK0kQBLx4E",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "High Tech/High Tech Equipment.eqp",
+										"id": "eDpwycU3319jm_aUv"
+									},
+									"description": "9x19mm Parabellum",
+									"reference": "HT176",
+									"tags": [
+										"Ammunition",
+										"Warheads"
+									],
+									"base_value": "0.3",
+									"base_weight": "0.026 lb",
+									"quantity": 19,
+									"equipped": true,
+									"calc": {
+										"value": 0.3,
+										"extended_value": 5.7,
+										"weight": "0.026 lb",
+										"extended_weight": "0.494 lb"
+									}
+								}
+							],
+							"calc": {
+								"value": 32.5,
+								"extended_value": 38.2,
+								"weight": "0.21 lb",
+								"extended_weight": "0.704 lb"
+							}
+						},
+						{
+							"id": "ecyenh193ZoIBeVcJ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "High Tech/High Tech Equipment.eqp",
+								"id": "etEMrb0nJU4ZJkJeY"
+							},
+							"description": "Small Tactical Light",
+							"reference": "HT52",
+							"local_notes": "25-yard beam. 2xXS/2hrs.",
+							"tech_level": "8",
+							"tags": [
+								"General Equipment"
+							],
+							"base_value": "100",
 							"base_weight": "0.25 lb",
+							"weapons": [
+								{
+									"id": "wxerPJa-vZ7rwWZm-",
+									"sv": 1,
+									"damage": {
+										"type": "cr",
+										"st": "thr"
+									},
+									"usage": "Punch",
+									"reach": "C",
+									"parry": "0",
+									"defaults": [
+										{
+											"type": "dx"
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Boxing"
+											}
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											}
+										},
+										{
+											"type": "skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "Karate"
+											}
+										}
+									],
+									"calc": {
+										"level": 12,
+										"damage": "1d-3 cr",
+										"parry": "9"
+									}
+								}
+							],
 							"quantity": 1,
 							"equipped": true,
 							"calc": {
-								"value": 150,
-								"extended_value": 150,
+								"value": 100,
+								"extended_value": 100,
 								"weight": "0.25 lb",
 								"extended_weight": "0.25 lb"
 							}
 						}
 					],
 					"calc": {
-						"value": 568,
-						"extended_value": 756.5,
-						"weight": "1.4 lb",
-						"extended_weight": "2.38 lb"
-					}
-				},
-				{
-					"id": "EzqPJ-TFkSq2ixx1h",
-					"source": {
-						"library": "richardwilkes/gcs_master_library",
-						"path": "High Tech/High Tech Equipment.eqp",
-						"id": "EeaduNb8xd0rLFpYz"
-					},
-					"description": "Glock 17, 9x19mm 19-round magazine",
-					"reference": "HT100",
-					"local_notes": "Requires 9x19mm Parabellum ammunition",
-					"tech_level": "8",
-					"legality_class": "3",
-					"tags": [
-						"Ammunition",
-						"Magazines",
-						"Pistol"
-					],
-					"base_value": "32.5",
-					"base_weight": "0.21 lb",
-					"quantity": 1,
-					"children": [
-						{
-							"id": "eBPRPYxz35cpcSv8L",
-							"source": {
-								"library": "richardwilkes/gcs_master_library",
-								"path": "High Tech/High Tech Equipment.eqp",
-								"id": "eDpwycU3319jm_aUv"
-							},
-							"description": "9x19mm Parabellum",
-							"reference": "HT176",
-							"tags": [
-								"Ammunition",
-								"Warheads"
-							],
-							"base_value": "0.3",
-							"base_weight": "0.026 lb",
-							"quantity": 19,
-							"equipped": true,
-							"calc": {
-								"value": 0.3,
-								"extended_value": 5.7,
-								"weight": "0.026 lb",
-								"extended_weight": "0.494 lb"
-							}
-						}
-					],
-					"calc": {
-						"value": 32.5,
-						"extended_value": 38.2,
-						"weight": "0.21 lb",
-						"extended_weight": "0.704 lb"
-					}
-				},
-				{
-					"id": "Edknwk8MrUMyskhtq",
-					"source": {
-						"library": "richardwilkes/gcs_master_library",
-						"path": "High Tech/High Tech Equipment.eqp",
-						"id": "EeaduNb8xd0rLFpYz"
-					},
-					"description": "Glock 17, 9x19mm 19-round magazine",
-					"reference": "HT100",
-					"local_notes": "Requires 9x19mm Parabellum ammunition",
-					"tech_level": "8",
-					"legality_class": "3",
-					"tags": [
-						"Ammunition",
-						"Magazines",
-						"Pistol"
-					],
-					"base_value": "32.5",
-					"base_weight": "0.21 lb",
-					"quantity": 1,
-					"children": [
-						{
-							"id": "eNC65X3mK0kQBLx4E",
-							"source": {
-								"library": "richardwilkes/gcs_master_library",
-								"path": "High Tech/High Tech Equipment.eqp",
-								"id": "eDpwycU3319jm_aUv"
-							},
-							"description": "9x19mm Parabellum",
-							"reference": "HT176",
-							"tags": [
-								"Ammunition",
-								"Warheads"
-							],
-							"base_value": "0.3",
-							"base_weight": "0.026 lb",
-							"quantity": 19,
-							"equipped": true,
-							"calc": {
-								"value": 0.3,
-								"extended_value": 5.7,
-								"weight": "0.026 lb",
-								"extended_weight": "0.494 lb"
-							}
-						}
-					],
-					"calc": {
-						"value": 32.5,
-								"extended_value": 38.2,
-						"weight": "0.21 lb",
-								"extended_weight": "0.704 lb"
-					}
-				},
-				{
-					"id": "ecyenh193ZoIBeVcJ",
-					"source": {
-						"library": "richardwilkes/gcs_master_library",
-						"path": "High Tech/High Tech Equipment.eqp",
-						"id": "etEMrb0nJU4ZJkJeY"
-					},
-					"description": "Small Tactical Light",
-					"reference": "HT52",
-					"local_notes": "25-yard beam. 2xXS/2hrs.",
-					"tech_level": "8",
-					"tags": [
-						"General Equipment"
-					],
-					"base_value": "100",
-					"base_weight": "0.25 lb",
-					"weapons": [
-						{
-							"id": "wxerPJa-vZ7rwWZm-",
-							"sv": 1,
-							"damage": {
-								"type": "cr",
-								"st": "thr"
-							},
-							"usage": "Punch",
-							"reach": "C",
-							"parry": "0",
-							"defaults": [
-								{
-									"type": "dx"
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Boxing"
-									}
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Brawling"
-									}
-								},
-								{
-									"type": "skill",
-									"name": {
-										"compare": "is",
-										"qualifier": "Karate"
-									}
-								}
-							],
-							"calc": {
-								"level": 12,
-								"damage": "1d-3 cr",
-								"parry": "9"
-							}
-						}
-					],
-					"quantity": 1,
-					"equipped": true,
-					"calc": {
-						"value": 100,
-						"extended_value": 100,
-						"weight": "0.25 lb",
-						"extended_weight": "0.25 lb"
-					}
-				}
-			],
-			"calc": {
-				"value": 50,
+						"value": 50,
 						"extended_value": 982.9,
-				"weight": "1 lb",
+						"weight": "1 lb",
 						"extended_weight": "5.038 lb"
 					}
 				}
@@ -8635,7 +8640,7 @@
 		}
 	],
 	"created_date": "2026-08-11T10:12:39-07:00",
-	"modified_date": "2026-12-07T17:26:46-08:00",
+	"modified_date": "2026-12-14T15:45:06-08:00",
 	"calc": {
 		"swing": "1d-2",
 		"thrust": "1d-3",
