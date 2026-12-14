@@ -3637,6 +3637,15 @@
 					"calc": {
 						"points": 0
 					}
+				},
+				{
+					"id": "thXME0lLd0pZzs0_Y",
+					"name": "Cosmic Pockets",
+					"local_notes": "Greater Control Crossroads",
+					"userdesc": "Active until 20191027",
+					"calc": {
+						"points": 0
+					}
 				}
 			],
 			"calc": {
@@ -5413,20 +5422,6 @@
 			}
 		},
 		{
-			"id": "edb4IsJw7ZYA_KUf4",
-			"description": "White Windbreaker",
-			"legality_class": "4",
-			"base_value": "50",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 50,
-				"extended_value": 50,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
 			"id": "eyAfUPvCgF6FTSS6d",
 			"description": "Smart Phone",
 			"local_notes": "Complexity 2 computer. Stores 128 GB.10hrs.",
@@ -5458,6 +5453,162 @@
 				"extended_value": 490,
 				"weight": "0 lb",
 				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "Ei1I5r9jKTlUsNw12",
+			"description": "Cosmic Pockets",
+			"local_notes": "Greater Control Crossroads. Active until 20191027.",
+			"legality_class": "4",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "contained_weight_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_most",
+							"qualifier": "32 lb"
+						}
+					}
+				]
+			},
+			"features": [
+				{
+					"type": "contained_weight_reduction",
+					"switchable": true,
+					"reduction": "100%"
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"switched_on": true,
+			"children": [
+				{
+					"id": "EySgOAieJgZHKHmMF",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Equipment.eqp",
+						"id": "ESjtIfyzScVP49ity"
+					},
+					"description": "Backpack, Small",
+					"reference": "B288",
+					"tech_level": "5",
+					"tags": [
+						"Camping and Survival Gear"
+					],
+					"base_value": "60",
+					"base_weight": "3 lb",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "contained_weight_prereq",
+								"has": true,
+								"qualifier": {
+									"compare": "at_most",
+									"qualifier": "40 lb"
+								}
+							}
+						]
+					},
+					"modifiers": [
+						{
+							"id": "fkBQl0n6riGO-gapR",
+							"name": "Modern pack",
+							"local_notes": "Per High Tech pg. 54, all packs have half weight at TL8 and this pack has double the value",
+							"tech_level": "8",
+							"cost": "+100%",
+							"weight": "-50%"
+						}
+					],
+					"quantity": 1,
+					"equipped": true,
+					"children": [
+						{
+							"id": "edb4IsJw7ZYA_KUf4",
+							"description": "White Windbreaker",
+							"legality_class": "4",
+							"base_value": "50",
+							"quantity": 1,
+							"equipped": true,
+							"calc": {
+								"value": 50,
+								"extended_value": 50,
+								"weight": "0 lb",
+								"extended_weight": "0 lb"
+							}
+						},
+						{
+							"id": "eVfGvRD44WjTqx_-F",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Equipment.eqp",
+								"id": "eQwYw3YMYdWxfoOrH"
+							},
+							"description": "Computer, Laptop",
+							"reference": "B288",
+							"local_notes": "Modem plugs into phone. 2 hrs.",
+							"tech_level": "8",
+							"tags": [
+								"Communications and Information Gear"
+							],
+							"base_value": "1500",
+							"base_weight": "3 lb",
+							"quantity": 1,
+							"calc": {
+								"value": 1500,
+								"extended_value": 1500,
+								"weight": "3 lb",
+								"extended_weight": "3 lb"
+							}
+						},
+						{
+							"id": "eb1WpUA2pKU7NjyQ4",
+							"description": "Clozapine",
+							"tech_level": "8",
+							"legality_class": "4",
+							"base_value": "2.50",
+							"base_weight": "0.00220462",
+							"quantity": 30,
+							"calc": {
+								"value": 2.5,
+								"extended_value": 75,
+								"weight": "0.0022 lb",
+								"extended_weight": "0.066 lb"
+							}
+						},
+						{
+							"id": "eYc7GHNn4_POln6eY",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "High Tech/High Tech Equipment.eqp",
+								"id": "etov9k4NAYsrYD35r"
+							},
+							"description": "Multi-Tool",
+							"reference": "HT26",
+							"tech_level": "5",
+							"tags": [
+								"General Equipment"
+							],
+							"base_value": "50",
+							"base_weight": "0.5 lb",
+							"quantity": 1,
+							"calc": {
+								"value": 50,
+								"extended_value": 50,
+								"weight": "0.5 lb",
+								"extended_weight": "0.5 lb"
+							}
+						}
+					],
+					"calc": {
+						"value": 120,
+						"extended_value": 1795,
+						"weight": "1.5 lb",
+						"extended_weight": "5.066 lb"
 			}
 		},
 		{
@@ -5846,94 +5997,6 @@
 					"quantity": 1,
 					"children": [
 						{
-							"id": "EySgOAieJgZHKHmMF",
-							"source": {
-								"library": "richardwilkes/gcs_master_library",
-								"path": "Basic Set/Basic Set Equipment.eqp",
-								"id": "ESjtIfyzScVP49ity"
-							},
-							"description": "Backpack, Small",
-							"reference": "B288",
-							"tech_level": "5",
-							"tags": [
-								"Camping and Survival Gear"
-							],
-							"base_value": "60",
-							"base_weight": "3 lb",
-							"prereqs": {
-								"type": "prereq_list",
-								"all": true,
-								"prereqs": [
-									{
-										"type": "contained_weight_prereq",
-										"has": true,
-										"qualifier": {
-											"compare": "at_most",
-											"qualifier": "40 lb"
-										}
-									}
-								]
-							},
-							"modifiers": [
-								{
-									"id": "fkBQl0n6riGO-gapR",
-									"name": "Modern pack",
-									"local_notes": "Per High Tech pg. 54, all packs have half weight at TL8 and this pack has double the value",
-									"tech_level": "8",
-									"cost": "+100%",
-									"weight": "-50%"
-								}
-							],
-							"quantity": 1,
-							"equipped": true,
-							"children": [
-								{
-									"id": "eb1WpUA2pKU7NjyQ4",
-									"description": "Clozapine",
-									"tech_level": "8",
-									"legality_class": "4",
-									"base_value": "2.50",
-									"base_weight": "0.00220462",
-									"quantity": 30,
-									"calc": {
-										"value": 2.5,
-										"extended_value": 75,
-										"weight": "0.0022 lb",
-										"extended_weight": "0.066 lb"
-									}
-								},
-								{
-									"id": "eYc7GHNn4_POln6eY",
-									"source": {
-										"library": "richardwilkes/gcs_master_library",
-										"path": "High Tech/High Tech Equipment.eqp",
-										"id": "etov9k4NAYsrYD35r"
-									},
-									"description": "Multi-Tool",
-									"reference": "HT26",
-									"tech_level": "5",
-									"tags": [
-										"General Equipment"
-									],
-									"base_value": "50",
-									"base_weight": "0.5 lb",
-									"quantity": 1,
-									"calc": {
-										"value": 50,
-										"extended_value": 50,
-										"weight": "0.5 lb",
-										"extended_weight": "0.5 lb"
-									}
-								}
-							],
-							"calc": {
-								"value": 120,
-								"extended_value": 245,
-								"weight": "1.5 lb",
-								"extended_weight": "2.066 lb"
-							}
-						},
-						{
 							"id": "eNC65X3mK0kQBLx4E",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
@@ -5960,9 +6023,9 @@
 					],
 					"calc": {
 						"value": 32.5,
-						"extended_value": 283.2,
+								"extended_value": 38.2,
 						"weight": "0.21 lb",
-						"extended_weight": "2.77 lb"
+								"extended_weight": "0.704 lb"
 					}
 				},
 				{
@@ -6037,33 +6100,17 @@
 			],
 			"calc": {
 				"value": 50,
-				"extended_value": 1227.9,
+						"extended_value": 982.9,
 				"weight": "1 lb",
-				"extended_weight": "7.104 lb"
-			}
-		},
-		{
-			"id": "eVfGvRD44WjTqx_-F",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Equipment.eqp",
-				"id": "eQwYw3YMYdWxfoOrH"
-			},
-			"description": "Computer, Laptop",
-			"reference": "B288",
-			"local_notes": "Modem plugs into phone. 2 hrs.",
-			"tech_level": "8",
-			"tags": [
-				"Communications and Information Gear"
+						"extended_weight": "5.038 lb"
+					}
+				}
 			],
-			"base_value": "1500",
-			"base_weight": "3 lb",
-			"quantity": 1,
 			"calc": {
-				"value": 1500,
-				"extended_value": 1500,
-				"weight": "3 lb",
-				"extended_weight": "3 lb"
+				"value": 0,
+				"extended_value": 2777.9,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
 			}
 		}
 	],
