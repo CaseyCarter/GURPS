@@ -5906,13 +5906,13 @@
 			"legality_class": "4",
 			"base_value": "2.50",
 			"base_weight": "0.00220462",
-			"quantity": 26,
+			"quantity": 25,
 			"equipped": true,
 			"calc": {
 				"value": 2.5,
-				"extended_value": 65,
+				"extended_value": 62.5,
 				"weight": "0.0022 lb",
-				"extended_weight": "0.0572 lb"
+				"extended_weight": "0.055 lb"
 			}
 		},
 		{
