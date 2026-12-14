@@ -1111,10 +1111,10 @@
 		{
 			"attr_id": "hs",
 			"adj": 0,
-			"damage": 1,
+			"damage": 9,
 			"calc": {
 				"value": 20,
-				"current": 19,
+				"current": 11,
 				"points": 0
 			}
 		}
@@ -7842,10 +7842,10 @@
 			"description": "Currency (USD)",
 			"legality_class": "4",
 			"base_value": "1",
-			"quantity": 490,
+			"quantity": 487,
 			"calc": {
 				"value": 1,
-				"extended_value": 490,
+				"extended_value": 487,
 				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
@@ -7997,13 +7997,27 @@
 								"weight": "0.5 lb",
 								"extended_weight": "0.5 lb"
 							}
+						},
+						{
+							"id": "eoaXJamVy7_yTYFgd",
+							"description": "Healing M&M",
+							"local_notes": "Heals 2d when consumed",
+							"legality_class": "4",
+							"base_weight": "0.002",
+							"quantity": 4,
+							"calc": {
+								"value": 0,
+								"extended_value": 0,
+								"weight": "0.002 lb",
+								"extended_weight": "0.008 lb"
+							}
 						}
 					],
 					"calc": {
 						"value": 120,
 						"extended_value": 1795,
 						"weight": "1.5 lb",
-						"extended_weight": "5.066 lb"
+						"extended_weight": "5.074 lb"
 			}
 		},
 		{
