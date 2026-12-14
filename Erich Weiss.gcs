@@ -3646,6 +3646,1343 @@
 					"calc": {
 						"points": 0
 					}
+				},
+				{
+					"id": "tdYeciNJ_omVk6Wnp",
+					"name": "Ringdown",
+					"local_notes": "Greater Create Energy",
+					"nameables": {
+						"Attack Type": {
+							"label": "Attack Type",
+							"free_form": true
+						}
+					},
+					"userdesc": "Active until 20191004",
+					"replacements": {
+						"Attack Type": "Projectile"
+					},
+					"features": [
+						{
+							"type": "grant_trait",
+							"amount": 5,
+							"adjust": "set_level",
+							"trait": {
+								"id": "tQxxmbUO0CdE9OFQd",
+								"source": {
+									"library": "richardwilkes/gcs_master_library",
+									"path": "Basic Set/Basic Set Traits.adq",
+									"id": "tiSMEnPxz8njtqMqF"
+								},
+								"name": "Ringdown Primary",
+								"reference": "B62,P53,MA45",
+								"tags": [
+									"Advantage",
+									"Exotic",
+									"Physical"
+								],
+								"modifiers": [
+									{
+										"id": "mjh8ABN6fR80b8z-J",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mE330OLxul5UKELbB"
+										},
+										"name": "Double Blunt Trauma",
+										"reference": "B104",
+										"cost_adj": "20%",
+										"disabled": true
+									},
+									{
+										"id": "mH7UAd_3lfVjSraM1",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mW_gQI0OKWAeha-9r"
+										},
+										"name": "Explosion",
+										"reference": "B104",
+										"cost_adj": "50%",
+										"levels": 1,
+										"disabled": true
+									},
+									{
+										"id": "mIPOWV-8xrWNoLYjv",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mAhO4v5OK7n2hkXmV"
+										},
+										"name": "Fragmentation",
+										"reference": "B104",
+										"cost_adj": "15%",
+										"levels": 1,
+										"disabled": true
+									},
+									{
+										"id": "mfnvRsPLEEAVSWrIR",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "meXeMCtfzJfd47AYe"
+										},
+										"name": "Fragmentation",
+										"reference": "B104",
+										"local_notes": "Hot",
+										"cost_adj": "15%",
+										"levels": 1,
+										"disabled": true
+									},
+									{
+										"id": "mLv-kfnYyLxK9NAvp",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mppCrpyrutQW3krUF"
+										},
+										"name": "Surge",
+										"reference": "B104",
+										"cost_adj": "20%",
+										"disabled": true
+									},
+									{
+										"id": "meztBubOU6U7WATNQ",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "moTf8WrXxJ67BQoC4"
+										},
+										"name": "Armor Divisor",
+										"reference": "B102",
+										"local_notes": "2",
+										"cost_adj": "50%",
+										"disabled": true
+									},
+									{
+										"id": "m_MVk7K82ru0pxOnx",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mQkKH-f7naQtCNJLM"
+										},
+										"name": "Armor Divisor",
+										"reference": "B102",
+										"local_notes": "3",
+										"cost_adj": "100%",
+										"disabled": true
+									},
+									{
+										"id": "m5TfXpOtKbrkOlQux",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mPikWxbGuNSi0fEGO"
+										},
+										"name": "Armor Divisor",
+										"reference": "B102",
+										"local_notes": "5",
+										"cost_adj": "150%",
+										"disabled": true
+									},
+									{
+										"id": "mA6F3hqpJQ5Ul1qFO",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mTE11dsjRtaUrK-Hl"
+										},
+										"name": "Armor Divisor",
+										"reference": "B102",
+										"local_notes": "10",
+										"cost_adj": "200%",
+										"disabled": true
+									},
+									{
+										"id": "mZxbpKlLXsL22UcLW",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mElw-ZLI05t3Blc0R"
+										},
+										"name": "Side Effect",
+										"reference": "B109",
+										"local_notes": "@Effect@",
+										"disabled": true
+									},
+									{
+										"id": "mhr9fB4MtRDK_57PJ",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m1OQB-0deQEJCFzfF"
+										},
+										"name": "Symptoms",
+										"reference": "B109",
+										"local_notes": "@Effect@",
+										"disabled": true
+									},
+									{
+										"id": "mauYNJsmAC30DCyPo",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "muPZfIEvEEhqHc6Sj"
+										},
+										"name": "Armor Divisor",
+										"reference": "B110",
+										"local_notes": "0.5",
+										"cost_adj": "-30%",
+										"disabled": true
+									},
+									{
+										"id": "mMq4Ynzo5oKudZwBB",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m_GC3dwLVgklBSn7R"
+										},
+										"name": "Armor Divisor",
+										"reference": "B110",
+										"local_notes": "0.2",
+										"cost_adj": "-50%",
+										"disabled": true
+									},
+									{
+										"id": "meIsWa5lc-biLcta4",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "msJJk_O9COsPiiXA7"
+										},
+										"name": "Armor Divisor",
+										"reference": "B110",
+										"local_notes": "0.1",
+										"cost_adj": "-70%",
+										"disabled": true
+									},
+									{
+										"id": "mKtBqYuCbvoOH3D-M",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "myutNb3ewoPQEaARe"
+										},
+										"name": "No Blunt Trauma",
+										"reference": "B111",
+										"cost_adj": "-20%",
+										"disabled": true
+									},
+									{
+										"id": "myvWR6UtML_giDozr",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mUej4AZEp1wsiNfwX"
+										},
+										"name": "No Wounding",
+										"reference": "B111",
+										"cost_adj": "-50%",
+										"disabled": true
+									},
+									{
+										"id": "mQ8SHdg4VhNp-p_TS",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mmH-1pLqnsSc1KH2M"
+										},
+										"name": "Incendiary",
+										"reference": "B104",
+										"cost_adj": "10%",
+										"disabled": true
+									},
+									{
+										"id": "mZ-6TRlrc8ZfAzmqG",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "marrU53ql1YWkxmYR"
+										},
+										"name": "AP Ammo",
+										"reference": "PU4:18",
+										"cost_adj": "35%",
+										"disabled": true
+									},
+									{
+										"id": "MOfa27ZrYfNRXY9LB",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "MgEvipsQA7KZClGXm"
+										},
+										"name": "Melee Attack modifiers",
+										"local_notes": "unhide the melee weapon usage and hide the ranged weapon usage",
+										"children": [
+											{
+												"id": "msW8QmN_NtIy0UDzL",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "m47nWv7v6Dr8O7m9o"
+												},
+												"name": "Melee Attack, Reach C",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-30%",
+												"disabled": true
+											},
+											{
+												"id": "mVYyOLUnuOr4QdTkP",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mrCfh-IN3lmXimEHj"
+												},
+												"name": "Melee Attack, Reach 1",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-25%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "mOucdLGcJulM85fom",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mga_lYWN5MUEMuKVW"
+												},
+												"name": "Melee Attack, Reach 2",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-25%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 2
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 2
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "mCU6BCmsfKOpvh-yx",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mgj5HUpW91s1R87Rb"
+												},
+												"name": "Melee Attack, Reach C,1",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-20%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "mGT7cfJ8QUL59g70G",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mpNpXVDtOcSoDyv95"
+												},
+												"name": "Melee Attack, Reach 1,2",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-20%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 2
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "mW7FUBZ56CglwY6Nv",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "m52dw77Bow22djlZJ"
+												},
+												"name": "Melee Attack, Reach 2,3",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-20%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 3
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 2
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "mEHm0D11Y2-1cvTUA",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mn5z28sXGhJ75_nDy"
+												},
+												"name": "Melee Attack, Reach 1-4",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-15%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 4
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "mmaPGIQLArh8zs0N_",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mHV4ZH7iT2lFLgSnL"
+												},
+												"name": "Cannot Parry",
+												"reference": "B112",
+												"reference_highlight": "If your attack cannot parry",
+												"cost_adj": "-5%",
+												"features": [
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "can_parry",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											}
+										]
+									}
+								],
+								"points_per_level": 8,
+								"weapons": [
+									{
+										"id": "w4yVsEjPzuQ98OHwG",
+										"sv": 1,
+										"damage": {
+											"type": "pi++",
+											"base_leveled": "1d"
+										},
+										"reach": "C",
+										"parry": "0",
+										"defaults": [
+											{
+												"type": "skill",
+												"name": {
+													"compare": "is",
+													"qualifier": "Brawling"
+												}
+											},
+											{
+												"type": "dx"
+											}
+										],
+										"hide": true,
+										"calc": {
+											"damage": "1d per level  pi++"
+										}
+									},
+									{
+										"id": "Wc48TL95cNoCMFCnY",
+										"sv": 1,
+										"damage": {
+											"type": "pi++",
+											"base_leveled": "1d"
+										},
+										"accuracy": "3",
+										"range": "10/100",
+										"rate_of_fire": "1",
+										"recoil": "1",
+										"defaults": [
+											{
+												"type": "skill",
+												"name": {
+													"compare": "is",
+													"qualifier": "Innate Attack"
+												},
+												"specialization": {
+													"compare": "is",
+													"qualifier": "@Attack Type@"
+												}
+											},
+											{
+												"type": "skill",
+												"name": {
+													"compare": "is",
+													"qualifier": "Innate Attack"
+												},
+												"modifier": -2
+											},
+											{
+												"type": "dx",
+												"modifier": -4
+											}
+										],
+										"calc": {
+											"damage": "1d per level  pi++"
+										}
+									}
+								],
+								"can_level": true,
+								"levels": 1,
+								"calc": {
+									"points": 8,
+									"level": 1,
+									"current_level": 1
+								}
+							}
+						},
+						{
+							"type": "grant_trait",
+							"amount": 2,
+							"adjust": "set_level",
+							"trait": {
+								"id": "t0VbNceDxfG-Fp9Nf",
+								"source": {
+									"library": "richardwilkes/gcs_master_library",
+									"path": "Basic Set/Basic Set Traits.adq",
+									"id": "tPn0MAB9RgKaGCCBe"
+								},
+								"name": "Ringdown Follow-Up",
+								"reference": "B61,P53,MA45",
+								"tags": [
+									"Advantage",
+									"Exotic",
+									"Physical"
+								],
+								"modifiers": [
+									{
+										"id": "mEw5kvU3rNXo2rgHB",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mUndwDparCNoxa9nN"
+										},
+										"name": "Explosion",
+										"reference": "B104",
+										"cost_adj": "50%",
+										"levels": 1,
+										"disabled": true
+									},
+									{
+										"id": "mxCO9tRl1PKqSYJIh",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m4Lkn_iRRUHTlEuAe"
+										},
+										"name": "Fragmentation",
+										"reference": "B104",
+										"cost_adj": "15%",
+										"levels": 1,
+										"disabled": true
+									},
+									{
+										"id": "mGvHskHU2NFFUhpJ6",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mhWvagWEAO8LWYqm0"
+										},
+										"name": "Fragmentation",
+										"reference": "B104",
+										"local_notes": "Hot",
+										"cost_adj": "15%",
+										"levels": 1,
+										"disabled": true
+									},
+									{
+										"id": "mnZ9Kug81JgqymSDl",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mjX8HlyJzs3xJOSlC"
+										},
+										"name": "Surge",
+										"reference": "B104",
+										"cost_adj": "20%",
+										"disabled": true
+									},
+									{
+										"id": "m1zsHo6R_ZUAMpDLj",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mufsJBiZzf5IjzR0b"
+										},
+										"name": "Armor Divisor",
+										"reference": "B102",
+										"local_notes": "2",
+										"cost_adj": "50%",
+										"disabled": true
+									},
+									{
+										"id": "mrok9Kli0nJM1sXkL",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m5b7nK5vwgCgftcWF"
+										},
+										"name": "Armor Divisor",
+										"reference": "B102",
+										"local_notes": "3",
+										"cost_adj": "100%",
+										"disabled": true
+									},
+									{
+										"id": "mz62LZ2b1Nycw_rER",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mc9PHiyAK8S5ryDPe"
+										},
+										"name": "Armor Divisor",
+										"reference": "B102",
+										"local_notes": "5",
+										"cost_adj": "150%",
+										"disabled": true
+									},
+									{
+										"id": "mBjQrCg00iuqbZV2l",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mURBLObjiIgSKfea1"
+										},
+										"name": "Armor Divisor",
+										"reference": "B102",
+										"local_notes": "10",
+										"cost_adj": "200%",
+										"disabled": true
+									},
+									{
+										"id": "mQTshyiRz8EvKmWuY",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mDtE2va-9Yq9B4vpE"
+										},
+										"name": "Side Effect",
+										"reference": "B109",
+										"local_notes": "@Effect@",
+										"disabled": true
+									},
+									{
+										"id": "mTBBSz-DtEcnaT2so",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mxmzb7ick0d4kJK7O"
+										},
+										"name": "Symptoms",
+										"reference": "B109",
+										"local_notes": "@Effect@",
+										"disabled": true
+									},
+									{
+										"id": "mNzeBya0naTDnGdb1",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "meAxa0r3sIB3ZIK_x"
+										},
+										"name": "Armor Divisor",
+										"reference": "B110",
+										"local_notes": "0.5",
+										"cost_adj": "-30%",
+										"disabled": true
+									},
+									{
+										"id": "mQe3aR853L8EcUiqK",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m5RsTVhzkaXlwWwaB"
+										},
+										"name": "Armor Divisor",
+										"reference": "B110",
+										"local_notes": "0.2",
+										"cost_adj": "-50%",
+										"disabled": true
+									},
+									{
+										"id": "mEUZKTLx8elmYR1vq",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mjDZfbPm-YMZcqpcW"
+										},
+										"name": "Armor Divisor",
+										"reference": "B110",
+										"local_notes": "0.1",
+										"cost_adj": "-70%",
+										"disabled": true
+									},
+									{
+										"id": "m-sEs58nDw1t0dSFm",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mjcbv6Ckylqn0duaL"
+										},
+										"name": "No Blunt Trauma",
+										"reference": "B111",
+										"cost_adj": "-20%",
+										"disabled": true
+									},
+									{
+										"id": "mFkO1qqAmEq02x04M",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m3D5NG3GlNuRgAXV0"
+										},
+										"name": "No Knockback",
+										"reference": "B111",
+										"cost_adj": "-10%",
+										"disabled": true
+									},
+									{
+										"id": "mOaNp3e6kZ9mLP3lx",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mMeqaOmwYKHytmC77"
+										},
+										"name": "No Wounding",
+										"reference": "B111",
+										"cost_adj": "-50%",
+										"disabled": true
+									},
+									{
+										"id": "m5WKAEjrtrDz83D27",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m1jVErD-Qc045L_y7"
+										},
+										"name": "Double Knockback",
+										"reference": "B104",
+										"cost_adj": "20%"
+									},
+									{
+										"id": "mTW8YX6MZtEnDlwUq",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mhwF4pWq9Pgc_BhIQ"
+										},
+										"name": "Incendiary",
+										"reference": "B104",
+										"cost_adj": "10%",
+										"disabled": true
+									},
+									{
+										"id": "M8E3sA9sq762SFIKi",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "McvqdzPh1eHEkNp_1"
+										},
+										"name": "Melee Attack modifiers",
+										"local_notes": "unhide the melee weapon usage and hide the ranged weapon usage",
+										"children": [
+											{
+												"id": "mjQV38u1CA8zTJBcu",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mzTCG61zirdRQGe23"
+												},
+												"name": "Melee Attack, Reach C",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-30%",
+												"disabled": true
+											},
+											{
+												"id": "miB2DZkgzp_N_2RMk",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mh2hxLFcqwUYnap1W"
+												},
+												"name": "Melee Attack, Reach 1",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-25%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "mqnYSKYBIoHlJ34oU",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mwTi4FiAvxNtE-FGF"
+												},
+												"name": "Melee Attack, Reach 2",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-25%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 2
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 2
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "mcjNCWG218986QQnt",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mz98gOcS-iRg3EteC"
+												},
+												"name": "Melee Attack, Reach C,1",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-20%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "m2W4Mm4SzVusJvDTP",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mjepoUNlzuKSmTV9e"
+												},
+												"name": "Melee Attack, Reach 1,2",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-20%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 2
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "myLIBfc0vAI48pLN-",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mu681jtTkkxta2XvE"
+												},
+												"name": "Melee Attack, Reach 2,3",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-20%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 3
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 2
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "m-fSCGBzmUBpe5g4R",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mCNdweAERgF73QqZi"
+												},
+												"name": "Melee Attack, Reach 1-4",
+												"reference": "B112",
+												"reference_highlight": "Melee Attack",
+												"cost_adj": "-15%",
+												"features": [
+													{
+														"type": "weapon_max_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 4
+													},
+													{
+														"type": "weapon_min_reach_bonus",
+														"selection_type": "this_weapon",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													},
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "close_combat",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											},
+											{
+												"id": "mCdhW6QmaYqfiT6kH",
+												"source": {
+													"library": "richardwilkes/gcs_master_library",
+													"path": "Basic Set/Basic Set Traits.adq",
+													"id": "mKDPd9V12YWXIZk9R"
+												},
+												"name": "Cannot Parry",
+												"reference": "B112",
+												"reference_highlight": "If your attack cannot parry",
+												"cost_adj": "-5%",
+												"features": [
+													{
+														"type": "weapon_switch",
+														"selection_type": "this_weapon",
+														"switch_type": "can_parry",
+														"name": {
+															"compare": "is"
+														},
+														"level": {
+															"compare": "at_least"
+														},
+														"amount": 1
+													}
+												],
+												"disabled": true
+											}
+										]
+									}
+								],
+								"points_per_level": 5,
+								"weapons": [
+									{
+										"id": "wsuctCG2TMuRCQgdg",
+										"sv": 1,
+										"damage": {
+											"type": "cr",
+											"base_leveled": "1d"
+										},
+										"reach": "C",
+										"parry": "0",
+										"defaults": [
+											{
+												"type": "skill",
+												"name": {
+													"compare": "is",
+													"qualifier": "Brawling"
+												}
+											},
+											{
+												"type": "dx"
+											}
+										],
+										"hide": true,
+										"calc": {
+											"damage": "1d per level  cr"
+										}
+									},
+									{
+										"id": "W5TxEaoccXaU2qkvM",
+										"sv": 1,
+										"damage": {
+											"type": "cr",
+											"base_leveled": "1d"
+										},
+										"accuracy": "3",
+										"range": "10/100",
+										"rate_of_fire": "1",
+										"recoil": "1",
+										"defaults": [
+											{
+												"type": "skill",
+												"name": {
+													"compare": "is",
+													"qualifier": "Innate Attack"
+												},
+												"specialization": {
+													"compare": "is",
+													"qualifier": "@Attack Type@"
+												}
+											},
+											{
+												"type": "skill",
+												"name": {
+													"compare": "is",
+													"qualifier": "Innate Attack"
+												},
+												"modifier": -2
+											},
+											{
+												"type": "dx",
+												"modifier": -4
+											}
+										],
+										"calc": {
+											"damage": "1d per level  cr"
+										}
+									}
+								],
+								"can_level": true,
+								"levels": 1,
+								"calc": {
+									"points": 6,
+									"level": 1,
+									"current_level": 1
+								}
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
 				}
 			],
 			"calc": {
@@ -3707,6 +5044,1055 @@
 				"points": 0,
 				"level": 1,
 				"current_level": 1
+			}
+		},
+		{
+			"id": "tqOTKco6eeLmgPznT",
+			"granted_by": {
+				"grantor": "tdYeciNJ_omVk6Wnp",
+				"key": "tQxxmbUO0CdE9OFQd",
+				"hash": "590e15162d5c2962"
+			},
+			"name": "Ringdown Primary",
+			"reference": "B62,P53,MA45",
+			"tags": [
+				"Advantage",
+				"Exotic",
+				"Physical"
+			],
+			"replacements": {
+				"Attack Type": "Projectile"
+			},
+			"modifiers": [
+				{
+					"id": "mPFFiTCUQ1o-ybbwf",
+					"name": "Double Blunt Trauma",
+					"reference": "B104",
+					"cost_adj": "20%",
+					"disabled": true
+				},
+				{
+					"id": "m5EiMx0hGa2vIz_OI",
+					"name": "Explosion",
+					"reference": "B104",
+					"cost_adj": "50%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mNgnqek1eLickQWvV",
+					"name": "Fragmentation",
+					"reference": "B104",
+					"cost_adj": "15%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mc-sh1HrvBZye42sZ",
+					"name": "Fragmentation",
+					"reference": "B104",
+					"local_notes": "Hot",
+					"cost_adj": "15%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mvVx38y8yWdogSXRm",
+					"name": "Surge",
+					"reference": "B104",
+					"cost_adj": "20%",
+					"disabled": true
+				},
+				{
+					"id": "mFkOfrphrkDTqD_Lp",
+					"name": "Armor Divisor",
+					"reference": "B102",
+					"local_notes": "2",
+					"cost_adj": "50%",
+					"disabled": true
+				},
+				{
+					"id": "mWjAuyf5QFvrgTiV0",
+					"name": "Armor Divisor",
+					"reference": "B102",
+					"local_notes": "3",
+					"cost_adj": "100%",
+					"disabled": true
+				},
+				{
+					"id": "mWdoZI7V3dKBwbsOT",
+					"name": "Armor Divisor",
+					"reference": "B102",
+					"local_notes": "5",
+					"cost_adj": "150%",
+					"disabled": true
+				},
+				{
+					"id": "mRTWdERfP03Irmqp3",
+					"name": "Armor Divisor",
+					"reference": "B102",
+					"local_notes": "10",
+					"cost_adj": "200%",
+					"disabled": true
+				},
+				{
+					"id": "m8d7nTMci5E5W0qdl",
+					"name": "Side Effect",
+					"reference": "B109",
+					"local_notes": "@Effect@",
+					"disabled": true
+				},
+				{
+					"id": "m7u2OmcpTpWRRg3O6",
+					"name": "Symptoms",
+					"reference": "B109",
+					"local_notes": "@Effect@",
+					"disabled": true
+				},
+				{
+					"id": "mODILR9pz17xa-yUr",
+					"name": "Armor Divisor",
+					"reference": "B110",
+					"local_notes": "0.5",
+					"cost_adj": "-30%",
+					"disabled": true
+				},
+				{
+					"id": "mbmuquiqme_pAgXQ6",
+					"name": "Armor Divisor",
+					"reference": "B110",
+					"local_notes": "0.2",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mqS_NFE7K0LCkoA2H",
+					"name": "Armor Divisor",
+					"reference": "B110",
+					"local_notes": "0.1",
+					"cost_adj": "-70%",
+					"disabled": true
+				},
+				{
+					"id": "milCGf1NyZPEEx4EC",
+					"name": "No Blunt Trauma",
+					"reference": "B111",
+					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "mqmLmC4JWwTSit2Ul",
+					"name": "No Wounding",
+					"reference": "B111",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mfNmCN9fyHx6FVIde",
+					"name": "Incendiary",
+					"reference": "B104",
+					"cost_adj": "10%",
+					"disabled": true
+				},
+				{
+					"id": "mbNruuyxRssCM07DF",
+					"name": "AP Ammo",
+					"reference": "PU4:18",
+					"cost_adj": "35%",
+					"disabled": true
+				},
+				{
+					"id": "MrQBuqMNoD-UzJ9qI",
+					"name": "Melee Attack modifiers",
+					"local_notes": "unhide the melee weapon usage and hide the ranged weapon usage",
+					"children": [
+						{
+							"id": "mJUd_3bJua6Ln-bTU",
+							"name": "Melee Attack, Reach C",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-30%",
+							"disabled": true
+						},
+						{
+							"id": "m_NnaDDZWjtJ5nHyq",
+							"name": "Melee Attack, Reach 1",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-25%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "m2T_3T0j3oIZYDfsk",
+							"name": "Melee Attack, Reach 2",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-25%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 2
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 2
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "msGYpXAS_Gg2SL8Cq",
+							"name": "Melee Attack, Reach C,1",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-20%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "m_FoLNQfYuxDAucKc",
+							"name": "Melee Attack, Reach 1,2",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-20%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 2
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "m8Lw052D7929TWAua",
+							"name": "Melee Attack, Reach 2,3",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-20%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 3
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 2
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mRPEkRu6Cl52Vg1YO",
+							"name": "Melee Attack, Reach 1-4",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-15%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 4
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "m_av6m4Vlvqx4B5Zt",
+							"name": "Cannot Parry",
+							"reference": "B112",
+							"reference_highlight": "If your attack cannot parry",
+							"cost_adj": "-5%",
+							"features": [
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "can_parry",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						}
+					]
+				}
+			],
+			"points_per_level": 8,
+			"weapons": [
+				{
+					"id": "wJ86r--hezOHxWv0R",
+					"sv": 1,
+					"damage": {
+						"type": "pi++",
+						"base_leveled": "1d"
+					},
+					"reach": "C",
+					"parry": "0",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
+						},
+						{
+							"type": "dx"
+						}
+					],
+					"hide": true,
+					"calc": {
+						"level": 12,
+						"damage": "5d pi++",
+						"parry": "9"
+					}
+				},
+				{
+					"id": "WGLSwvMsYTcFRAa_q",
+					"sv": 1,
+					"damage": {
+						"type": "pi++",
+						"base_leveled": "1d"
+					},
+					"accuracy": "3",
+					"range": "10/100",
+					"rate_of_fire": "1",
+					"recoil": "1",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "dx",
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"level": 17,
+						"damage": "5d pi++"
+					}
+				}
+			],
+			"can_level": true,
+			"levels": 5,
+			"calc": {
+				"points": 0,
+				"level": 5,
+				"current_level": 5
+			}
+		},
+		{
+			"id": "tIssvEfuXcHHNIeV6",
+			"granted_by": {
+				"grantor": "tdYeciNJ_omVk6Wnp",
+				"key": "t0VbNceDxfG-Fp9Nf",
+				"hash": "6c12d3ff2ffe1377"
+			},
+			"name": "Ringdown Follow-Up",
+			"reference": "B61,P53,MA45",
+			"tags": [
+				"Advantage",
+				"Exotic",
+				"Physical"
+			],
+			"replacements": {
+				"Attack Type": "Projectile"
+			},
+			"modifiers": [
+				{
+					"id": "myKp7pJdQ-81E8c0o",
+					"name": "Explosion",
+					"reference": "B104",
+					"cost_adj": "50%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mLvK7yayK0WVCPMcf",
+					"name": "Fragmentation",
+					"reference": "B104",
+					"cost_adj": "15%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "msVAyWfpFtUf6T3A5",
+					"name": "Fragmentation",
+					"reference": "B104",
+					"local_notes": "Hot",
+					"cost_adj": "15%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mfCyPtBmzxFF9T7rP",
+					"name": "Surge",
+					"reference": "B104",
+					"cost_adj": "20%",
+					"disabled": true
+				},
+				{
+					"id": "msT-mOPQw4-qzIrQj",
+					"name": "Armor Divisor",
+					"reference": "B102",
+					"local_notes": "2",
+					"cost_adj": "50%",
+					"disabled": true
+				},
+				{
+					"id": "mjKrIwyu4J-4f-pzS",
+					"name": "Armor Divisor",
+					"reference": "B102",
+					"local_notes": "3",
+					"cost_adj": "100%",
+					"disabled": true
+				},
+				{
+					"id": "mDcFMGGI8WUhxS-hX",
+					"name": "Armor Divisor",
+					"reference": "B102",
+					"local_notes": "5",
+					"cost_adj": "150%",
+					"disabled": true
+				},
+				{
+					"id": "mKckfJXAxYTWg-fso",
+					"name": "Armor Divisor",
+					"reference": "B102",
+					"local_notes": "10",
+					"cost_adj": "200%",
+					"disabled": true
+				},
+				{
+					"id": "mSGgn8PgE4w2lkIiK",
+					"name": "Side Effect",
+					"reference": "B109",
+					"local_notes": "@Effect@",
+					"disabled": true
+				},
+				{
+					"id": "mFRJ5Zs3v9XrM6lrM",
+					"name": "Symptoms",
+					"reference": "B109",
+					"local_notes": "@Effect@",
+					"disabled": true
+				},
+				{
+					"id": "m3K5ObRicPGxSsHxL",
+					"name": "Armor Divisor",
+					"reference": "B110",
+					"local_notes": "0.5",
+					"cost_adj": "-30%",
+					"disabled": true
+				},
+				{
+					"id": "m5p_IRqsSJPsLxO1O",
+					"name": "Armor Divisor",
+					"reference": "B110",
+					"local_notes": "0.2",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mRkm3rNUU92JdwhYn",
+					"name": "Armor Divisor",
+					"reference": "B110",
+					"local_notes": "0.1",
+					"cost_adj": "-70%",
+					"disabled": true
+				},
+				{
+					"id": "msJ1w2uU6VX1UlAN5",
+					"name": "No Blunt Trauma",
+					"reference": "B111",
+					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "mszz9rtyTRqlKr9LJ",
+					"name": "No Knockback",
+					"reference": "B111",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "m5ssZWWR6587vT-KD",
+					"name": "No Wounding",
+					"reference": "B111",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "m3H_wc4GDSjELMHHQ",
+					"name": "Double Knockback",
+					"reference": "B104",
+					"cost_adj": "20%"
+				},
+				{
+					"id": "mVNMGhSzDoGv66cH-",
+					"name": "Incendiary",
+					"reference": "B104",
+					"cost_adj": "10%",
+					"disabled": true
+				},
+				{
+					"id": "MzPDs73L33m4mciFb",
+					"name": "Melee Attack modifiers",
+					"local_notes": "unhide the melee weapon usage and hide the ranged weapon usage",
+					"children": [
+						{
+							"id": "mnQjW7hSsueGE9E6N",
+							"name": "Melee Attack, Reach C",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-30%",
+							"disabled": true
+						},
+						{
+							"id": "m79ViXqIKHDiry2V5",
+							"name": "Melee Attack, Reach 1",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-25%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "moUbCzPraKYBr_Til",
+							"name": "Melee Attack, Reach 2",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-25%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 2
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 2
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "m_1Azsmq0vfdY4ree",
+							"name": "Melee Attack, Reach C,1",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-20%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "miUY9PlYFUwk4oUXL",
+							"name": "Melee Attack, Reach 1,2",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-20%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 2
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mq53F-eQj2NYDBzJO",
+							"name": "Melee Attack, Reach 2,3",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-20%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 3
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 2
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mCyfenz_Y_1SBY6cR",
+							"name": "Melee Attack, Reach 1-4",
+							"reference": "B112",
+							"reference_highlight": "Melee Attack",
+							"cost_adj": "-15%",
+							"features": [
+								{
+									"type": "weapon_max_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 4
+								},
+								{
+									"type": "weapon_min_reach_bonus",
+									"selection_type": "this_weapon",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								},
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "close_combat",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "m7E--zVpBTK03u5Cd",
+							"name": "Cannot Parry",
+							"reference": "B112",
+							"reference_highlight": "If your attack cannot parry",
+							"cost_adj": "-5%",
+							"features": [
+								{
+									"type": "weapon_switch",
+									"selection_type": "this_weapon",
+									"switch_type": "can_parry",
+									"name": {
+										"compare": "is"
+									},
+									"level": {
+										"compare": "at_least"
+									},
+									"amount": 1
+								}
+							],
+							"disabled": true
+						}
+					]
+				}
+			],
+			"points_per_level": 5,
+			"weapons": [
+				{
+					"id": "waVStvn0CLowWkL8z",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"base_leveled": "1d"
+					},
+					"reach": "C",
+					"parry": "0",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
+						},
+						{
+							"type": "dx"
+						}
+					],
+					"hide": true,
+					"calc": {
+						"level": 12,
+						"damage": "2d cr",
+						"parry": "9"
+					}
+				},
+				{
+					"id": "W4y__uXZaA5VVlKqc",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"base_leveled": "1d"
+					},
+					"accuracy": "3",
+					"range": "10/100",
+					"rate_of_fire": "1",
+					"recoil": "1",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "dx",
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"level": 17,
+						"damage": "2d cr"
+					}
+				}
+			],
+			"can_level": true,
+			"levels": 2,
+			"calc": {
+				"points": 0,
+				"level": 2,
+				"current_level": 2
 			}
 		}
 	],
