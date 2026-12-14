@@ -3492,6 +3492,213 @@
 			"calc": {
 				"points": -22
 			}
+		},
+		{
+			"id": "TmH1qt3UEPe5JXnIO",
+			"name": "Spell Effects",
+			"children": [
+				{
+					"id": "tJNnanW0W1njX8pUh",
+					"name": "Aimbot",
+					"local_notes": "Lesser Strengthen Body",
+					"userdesc": "Active until early 20191004",
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							},
+							"amount": 3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Pistol"
+							},
+							"amount": 3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Fast-Draw"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Pistol"
+							},
+							"amount": 3
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Fast-Draw"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Smartphone"
+							},
+							"amount": 3
+						},
+						{
+							"type": "grant_trait",
+							"amount": 1,
+							"adjust": "set_level",
+							"trait": {
+								"id": "twIqIRm5ME1iEPuFO",
+								"source": {
+									"library": "richardwilkes/gcs_master_library",
+									"path": "Basic Set/Basic Set Traits.adq",
+									"id": "tE_Ykx9nKvsgBGb6L"
+								},
+								"name": "Ambidexterity",
+								"reference": "B39",
+								"tags": [
+									"Advantage",
+									"Physical"
+								],
+								"base_points": 5,
+								"calc": {
+									"points": 5
+								}
+							}
+						},
+						{
+							"type": "grant_trait",
+							"amount": 1,
+							"adjust": "set_level",
+							"merge": "keep_highest",
+							"trait": {
+								"id": "tvdxcwam4kF6NrQOV",
+								"source": {
+									"library": "richardwilkes/gcs_master_library",
+									"path": "Basic Set/Basic Set Traits.adq",
+									"id": "tnoTxbCUvvok5k1Ep"
+								},
+								"name": "Extra Attack",
+								"reference": "B53,P49,MA44",
+								"tags": [
+									"Advantage",
+									"Physical"
+								],
+								"modifiers": [
+									{
+										"id": "m-WjbnXjavQQ44reR",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m2rozBHciKTuTfrgo"
+										},
+										"name": "Multi-Strike",
+										"reference": "P49",
+										"cost_adj": "20%",
+										"disabled": true
+									},
+									{
+										"id": "m8psUGR0q7qv0Cuso",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mGcMuYaUAd3sI5Ep8"
+										},
+										"name": "Single Skill",
+										"reference": "P49",
+										"local_notes": "@Skill@",
+										"cost_adj": "-20%",
+										"disabled": true
+									}
+								],
+								"points_per_level": 25,
+								"can_level": true,
+								"levels": 1,
+								"calc": {
+									"points": 25,
+									"level": 1,
+									"current_level": 1
+								}
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "t1t2K4KcX3vqoQO_c",
+			"granted_by": {
+				"grantor": "tJNnanW0W1njX8pUh",
+				"key": "twIqIRm5ME1iEPuFO",
+				"hash": "905043b50a9d0666"
+			},
+			"name": "Ambidexterity",
+			"reference": "B39",
+			"tags": [
+				"Advantage",
+				"Physical"
+			],
+			"base_points": 5,
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "tRjsDRNyatFiPAQ-f",
+			"granted_by": {
+				"grantor": "tJNnanW0W1njX8pUh",
+				"key": "tvdxcwam4kF6NrQOV",
+				"hash": "2a48d40bdb49521a"
+			},
+			"name": "Extra Attack",
+			"reference": "B53,P49,MA44",
+			"tags": [
+				"Advantage",
+				"Physical"
+			],
+			"modifiers": [
+				{
+					"id": "mfU_9uumOh_lgsU8j",
+					"name": "Multi-Strike",
+					"reference": "P49",
+					"cost_adj": "20%",
+					"disabled": true
+				},
+				{
+					"id": "m4V8rbThG9t5cDwfb",
+					"name": "Single Skill",
+					"reference": "P49",
+					"local_notes": "@Skill@",
+					"cost_adj": "-20%",
+					"disabled": true
+				}
+			],
+			"points_per_level": 25,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 0,
+				"level": 1,
+				"current_level": 1
+			}
 		}
 	],
 	"skills": [
@@ -4566,8 +4773,8 @@
 					"difficulty": "dx/e",
 					"points": 1,
 					"calc": {
-						"level": 12,
-						"rsl": "DX+0"
+						"level": 15,
+						"rsl": "DX+3"
 					}
 				},
 				{
@@ -4591,8 +4798,8 @@
 					"difficulty": "dx/e",
 					"points": 1,
 					"calc": {
-						"level": 12,
-						"rsl": "DX+0"
+						"level": 15,
+						"rsl": "DX+3"
 					}
 				},
 				{
@@ -4735,8 +4942,8 @@
 						"points": -8
 					},
 					"calc": {
-						"level": 14,
-						"rsl": "DX+2"
+						"level": 17,
+						"rsl": "DX+5"
 					}
 				},
 				{
@@ -4778,8 +4985,8 @@
 						"points": -8
 					},
 					"calc": {
-						"level": 14,
-						"rsl": "DX+2"
+						"level": 17,
+						"rsl": "DX+5"
 					}
 				},
 				{
@@ -5436,7 +5643,7 @@
 								}
 							],
 							"calc": {
-								"level": 14,
+										"level": 17,
 								"damage": "2d+2 pi"
 							}
 						}
