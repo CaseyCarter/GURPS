@@ -308,17 +308,22 @@ Roommate: Dan Richardson, apt# 437
     * Weight: 300 lb (3)
     * Duration: 1w (9)
 
-  * Meaty
+  * Beefy
 
-  * Smooth Operator
-
-### Prepared spells:
+### Active spells:
+  * Plan:
+    * conditional Destress.
+  * Cast early in the day on 20190927:
+    * Cosmic Pockets [Greater Control Crossroads]
+    * Ringdown [Greater Create Energy]
+    * Aimbot [Lesser Strengthen Body]
   * Conditionals:
+    * Major Heal: 3d [Greater Restore Body]
   * Charms:
-    * Make healing pills!
+    * 8@ Minor Heal: 2d (I have 4, and Livia has 4)
 
 ## Notes and tracking:
 * Energy:
 
-* Willow handed me a full-auto converted AR-15 that is now empty. I hid it under a dumpster in an alley in the city.
+* Willow handed me a full-auto converted AR-15 with 17 cartridges. I hid it under a dumpster in an alley in the city.
 * Renee and Willow are heading to Kirkland. Wesley will find a new place in the city. Renee will talk to Harvey (the Kirkland leader).
