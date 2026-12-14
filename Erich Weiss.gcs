@@ -5600,21 +5600,21 @@
 							],
 							"base_value": "0.3",
 							"base_weight": "0.026 lb",
-							"quantity": 0,
+							"quantity": 19,
 							"equipped": true,
 							"calc": {
 								"value": 0.3,
-								"extended_value": 0,
+								"extended_value": 5.7,
 								"weight": "0.026 lb",
-								"extended_weight": "0 lb"
+								"extended_weight": "0.494 lb"
 							}
 						}
 					],
 					"calc": {
 						"value": 32.5,
-						"extended_value": 32.5,
+						"extended_value": 38.2,
 						"weight": "0.21 lb",
-						"extended_weight": "0.21 lb"
+						"extended_weight": "0.704 lb"
 					}
 				},
 				{
@@ -5639,6 +5639,94 @@
 					"quantity": 1,
 					"children": [
 						{
+							"id": "EySgOAieJgZHKHmMF",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Equipment.eqp",
+								"id": "ESjtIfyzScVP49ity"
+							},
+							"description": "Backpack, Small",
+							"reference": "B288",
+							"tech_level": "5",
+							"tags": [
+								"Camping and Survival Gear"
+							],
+							"base_value": "60",
+							"base_weight": "3 lb",
+							"prereqs": {
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "contained_weight_prereq",
+										"has": true,
+										"qualifier": {
+											"compare": "at_most",
+											"qualifier": "40 lb"
+										}
+									}
+								]
+							},
+							"modifiers": [
+								{
+									"id": "fkBQl0n6riGO-gapR",
+									"name": "Modern pack",
+									"local_notes": "Per High Tech pg. 54, all packs have half weight at TL8 and this pack has double the value",
+									"tech_level": "8",
+									"cost": "+100%",
+									"weight": "-50%"
+								}
+							],
+							"quantity": 1,
+							"equipped": true,
+							"children": [
+								{
+									"id": "eb1WpUA2pKU7NjyQ4",
+									"description": "Clozapine",
+									"tech_level": "8",
+									"legality_class": "4",
+									"base_value": "2.50",
+									"base_weight": "0.00220462",
+									"quantity": 30,
+									"calc": {
+										"value": 2.5,
+										"extended_value": 75,
+										"weight": "0.0022 lb",
+										"extended_weight": "0.066 lb"
+									}
+								},
+								{
+									"id": "eYc7GHNn4_POln6eY",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "High Tech/High Tech Equipment.eqp",
+										"id": "etov9k4NAYsrYD35r"
+									},
+									"description": "Multi-Tool",
+									"reference": "HT26",
+									"tech_level": "5",
+									"tags": [
+										"General Equipment"
+									],
+									"base_value": "50",
+									"base_weight": "0.5 lb",
+									"quantity": 1,
+									"calc": {
+										"value": 50,
+										"extended_value": 50,
+										"weight": "0.5 lb",
+										"extended_weight": "0.5 lb"
+									}
+								}
+							],
+							"calc": {
+								"value": 120,
+								"extended_value": 245,
+								"weight": "1.5 lb",
+								"extended_weight": "2.066 lb"
+							}
+						},
+						{
 							"id": "eNC65X3mK0kQBLx4E",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
@@ -5653,21 +5741,21 @@
 							],
 							"base_value": "0.3",
 							"base_weight": "0.026 lb",
-							"quantity": 9,
+							"quantity": 19,
 							"equipped": true,
 							"calc": {
 								"value": 0.3,
-								"extended_value": 2.7,
+								"extended_value": 5.7,
 								"weight": "0.026 lb",
-								"extended_weight": "0.234 lb"
+								"extended_weight": "0.494 lb"
 							}
 						}
 					],
 					"calc": {
 						"value": 32.5,
-						"extended_value": 35.2,
+						"extended_value": 283.2,
 						"weight": "0.21 lb",
-						"extended_weight": "0.444 lb"
+						"extended_weight": "2.77 lb"
 					}
 				},
 				{
@@ -5742,97 +5830,9 @@
 			],
 			"calc": {
 				"value": 50,
-				"extended_value": 974.2,
+				"extended_value": 1227.9,
 				"weight": "1 lb",
-				"extended_weight": "4.284 lb"
-			}
-		},
-		{
-			"id": "EySgOAieJgZHKHmMF",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Equipment.eqp",
-				"id": "ESjtIfyzScVP49ity"
-			},
-			"description": "Backpack, Small",
-			"reference": "B288",
-			"tech_level": "5",
-			"tags": [
-				"Camping and Survival Gear"
-			],
-			"base_value": "60",
-			"base_weight": "3 lb",
-			"prereqs": {
-				"type": "prereq_list",
-				"all": true,
-				"prereqs": [
-					{
-						"type": "contained_weight_prereq",
-						"has": true,
-						"qualifier": {
-							"compare": "at_most",
-							"qualifier": "40 lb"
-						}
-					}
-				]
-			},
-			"modifiers": [
-				{
-					"id": "fkBQl0n6riGO-gapR",
-					"name": "Modern pack",
-					"local_notes": "Per High Tech pg. 54, all packs have half weight at TL8 and this pack has double the value",
-					"tech_level": "8",
-					"cost": "+100%",
-					"weight": "-50%"
-				}
-			],
-			"quantity": 1,
-			"equipped": true,
-			"children": [
-				{
-					"id": "eb1WpUA2pKU7NjyQ4",
-					"description": "Clozapine",
-					"tech_level": "8",
-					"legality_class": "4",
-					"base_value": "2.50",
-					"base_weight": "0.00220462",
-					"quantity": 30,
-					"calc": {
-						"value": 2.5,
-						"extended_value": 75,
-						"weight": "0.0022 lb",
-						"extended_weight": "0.066 lb"
-					}
-				},
-				{
-					"id": "eYc7GHNn4_POln6eY",
-					"source": {
-						"library": "richardwilkes/gcs_master_library",
-						"path": "High Tech/High Tech Equipment.eqp",
-						"id": "etov9k4NAYsrYD35r"
-					},
-					"description": "Multi-Tool",
-					"reference": "HT26",
-					"tech_level": "5",
-					"tags": [
-						"General Equipment"
-					],
-					"base_value": "50",
-					"base_weight": "0.5 lb",
-					"quantity": 1,
-					"calc": {
-						"value": 50,
-						"extended_value": 50,
-						"weight": "0.5 lb",
-						"extended_weight": "0.5 lb"
-					}
-				}
-			],
-			"calc": {
-				"value": 120,
-				"extended_value": 245,
-				"weight": "1.5 lb",
-				"extended_weight": "2.066 lb"
+				"extended_weight": "7.104 lb"
 			}
 		},
 		{
@@ -5930,13 +5930,13 @@
 			],
 			"base_value": "0.3",
 			"base_weight": "0.026 lb",
-			"quantity": 174,
+			"quantity": 145,
 			"equipped": true,
 			"calc": {
 				"value": 0.3,
-				"extended_value": 52.2,
+				"extended_value": 43.5,
 				"weight": "0.026 lb",
-				"extended_weight": "4.524 lb"
+				"extended_weight": "3.77 lb"
 			}
 		},
 		{
