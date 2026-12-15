@@ -223,10 +223,10 @@ Roommate: Dan Richardson, apt# 437
     * Duration: 1 month (11)
 
   * Comlink: 3x(2+6+2+3+9) = 66
-    Enables targets to stablish a Telesend link with one other target.
+    Enables targets to establish a Telesend link with one other target.
     * Greater Sense Mind (2)
       * Altered Trait: Telesend (30x20% = 6)
-        * Link Once on Cast (-80%) [FIXME: verify]
+        * Link Once on Cast (-80%)
     * AoE 2y (2)
     * Weight: 300 lb (3)
     * Duration: 1w (9)
