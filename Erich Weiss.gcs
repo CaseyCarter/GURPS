@@ -1112,9 +1112,10 @@
 		{
 			"attr_id": "mr",
 			"adj": 0,
+			"damage": 11,
 			"calc": {
 				"value": 15,
-				"current": 15,
+				"current": 4,
 				"points": 0
 			}
 		},
