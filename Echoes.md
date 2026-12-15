@@ -264,6 +264,7 @@ Roommate: Dan Richardson, apt# 437
 
   * Incognito Mode: 3x(5+40+2+3+6) = 168
     Confers invisibility on targets in the vicinity, mediated by tech devices.
+    -5% Traditional Trappings for FitBits.
     * Greater Control Energy (5)
       * Altered Trait: Invisibility (40x100% = 40)
         * Affects Machines +50%

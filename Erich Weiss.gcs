@@ -8233,6 +8233,21 @@
 			}
 		},
 		{
+			"id": "e0bJVPG7buj92NCcM",
+			"description": "FitBit",
+			"local_notes": "-5% Traditional Trappings for Incognito Mode",
+			"legality_class": "4",
+			"base_value": "150",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 150,
+				"extended_value": 150,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
 			"id": "eyAfUPvCgF6FTSS6d",
 			"description": "Smart Phone",
 			"local_notes": "Complexity 2 computer. Stores 128 GB.10hrs.",
@@ -9023,11 +9038,11 @@
 			"description": "Bank balance (USD)",
 			"legality_class": "4",
 			"base_value": "1",
-			"quantity": 6362.1,
+			"quantity": 5862.1,
 			"equipped": true,
 			"calc": {
 				"value": 1,
-				"extended_value": 6362.1,
+				"extended_value": 5862.1,
 				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
