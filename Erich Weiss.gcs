@@ -3540,6 +3540,42 @@
 			}
 		},
 		{
+			"id": "te109qDH2aklca1B8",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Thaumatology/Thaumatology - RPM Traits.adq",
+				"id": "t_c72I3_x83LCqtVP"
+			},
+			"name": "Ritual Mastery (@Ritual?@)",
+			"reference": "TRPM6",
+			"tags": [
+				"Mental",
+				"Perk",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Magery (Ritual Path)"
+						}
+					}
+				]
+			},
+			"replacements": {
+				"Ritual?": "Ringdown"
+			},
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "TmH1qt3UEPe5JXnIO",
 			"name": "Spell Effects",
 			"children": [
