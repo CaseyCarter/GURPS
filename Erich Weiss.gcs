@@ -985,11 +985,11 @@
 		},
 		{
 			"attr_id": "iq",
-			"adj": 7,
+			"adj": 9,
 			"calc": {
-				"value": 17,
-				"current": 17,
-				"points": 140
+				"value": 19,
+				"current": 19,
+				"points": 180
 			}
 		},
 		{
@@ -1003,11 +1003,11 @@
 		},
 		{
 			"attr_id": "will",
-			"adj": -2,
+			"adj": -4,
 			"calc": {
 				"value": 15,
 				"current": 15,
-				"points": -10
+				"points": -20
 			}
 		},
 		{
@@ -1021,11 +1021,11 @@
 		},
 		{
 			"attr_id": "per",
-			"adj": -2,
+			"adj": -4,
 			"calc": {
 				"value": 15,
 				"current": 15,
-				"points": -10
+				"points": -20
 			}
 		},
 		{
@@ -1113,8 +1113,8 @@
 			"attr_id": "mr",
 			"adj": 0,
 			"calc": {
-				"value": 9,
-				"current": 9,
+				"value": 15,
+				"current": 15,
 				"points": 0
 			}
 		},
@@ -1123,8 +1123,8 @@
 			"adj": 0,
 			"damage": 9,
 			"calc": {
-				"value": 20,
-				"current": 11,
+				"value": 24,
+				"current": 15,
 				"points": 0
 			}
 		}
@@ -3268,11 +3268,11 @@
 					],
 					"points_per_level": 10,
 					"can_level": true,
-					"levels": 3,
+					"levels": 5,
 					"calc": {
-						"points": 12,
-						"level": 3,
-						"current_level": 3
+						"points": 20,
+						"level": 5,
+						"current_level": 5
 					}
 				},
 				{
@@ -3311,7 +3311,7 @@
 				}
 			],
 			"calc": {
-				"points": 28
+				"points": 36
 			}
 		},
 		{
@@ -6454,12 +6454,12 @@
 							"qualifier": "Particle Physics"
 						},
 						"modifier": -8,
-						"level": 9,
-						"adjusted_level": 9,
-						"points": -9
+						"level": 11,
+						"adjusted_level": 11,
+						"points": -11
 					},
 					"calc": {
-						"level": 14,
+						"level": 16,
 						"rsl": "IQ-3"
 					}
 				},
@@ -6517,12 +6517,12 @@
 							"qualifier": "Particle Physics"
 						},
 						"modifier": -8,
-						"level": 9,
-						"adjusted_level": 9,
-						"points": -9
+						"level": 11,
+						"adjusted_level": 11,
+						"points": -11
 					},
 					"calc": {
-						"level": 15,
+						"level": 17,
 						"rsl": "IQ-2"
 					}
 				},
@@ -6580,12 +6580,12 @@
 							"qualifier": "Particle Physics"
 						},
 						"modifier": -8,
-						"level": 9,
-						"adjusted_level": 9,
-						"points": -9
+						"level": 11,
+						"adjusted_level": 11,
+						"points": -11
 					},
 					"calc": {
-						"level": 15,
+						"level": 17,
 						"rsl": "IQ-2"
 					}
 				},
@@ -6643,12 +6643,12 @@
 							"qualifier": "Particle Physics"
 						},
 						"modifier": -8,
-						"level": 9,
-						"adjusted_level": 9,
-						"points": -9
+						"level": 11,
+						"adjusted_level": 11,
+						"points": -11
 					},
 					"calc": {
-						"level": 15,
+						"level": 17,
 						"rsl": "IQ-2"
 					}
 				},
@@ -6706,12 +6706,12 @@
 							"qualifier": "Particle Physics"
 						},
 						"modifier": -8,
-						"level": 9,
-						"adjusted_level": 9,
-						"points": -9
+						"level": 11,
+						"adjusted_level": 11,
+						"points": -11
 					},
 					"calc": {
-						"level": 15,
+						"level": 17,
 						"rsl": "IQ-2"
 					}
 				},
@@ -6769,12 +6769,12 @@
 							"qualifier": "Particle Physics"
 						},
 						"modifier": -8,
-						"level": 9,
-						"adjusted_level": 9,
-						"points": -9
+						"level": 11,
+						"adjusted_level": 11,
+						"points": -11
 					},
 					"calc": {
-						"level": 15,
+						"level": 17,
 						"rsl": "IQ-2"
 					}
 				},
@@ -6832,12 +6832,12 @@
 							"qualifier": "Particle Physics"
 						},
 						"modifier": -8,
-						"level": 9,
-						"adjusted_level": 9,
-						"points": -9
+						"level": 11,
+						"adjusted_level": 11,
+						"points": -11
 					},
 					"calc": {
-						"level": 14,
+						"level": 16,
 						"rsl": "IQ-3"
 					}
 				}
@@ -6879,7 +6879,7 @@
 					"tech_level": "8",
 					"points": 2,
 					"calc": {
-						"level": 15,
+						"level": 17,
 						"rsl": "IQ-2"
 					}
 				},
@@ -6909,12 +6909,12 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -4,
-						"level": 13,
-						"adjusted_level": 13,
-						"points": -13
+						"level": 15,
+						"adjusted_level": 15,
+						"points": -15
 					},
 					"calc": {
-						"level": 18,
+						"level": 20,
 						"rsl": "IQ+1"
 					}
 				},
@@ -6935,7 +6935,7 @@
 					"tech_level": "8",
 					"points": 1,
 					"calc": {
-						"level": 15,
+						"level": 17,
 						"rsl": "IQ-2"
 					}
 				},
@@ -6996,12 +6996,12 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -5,
-						"level": 12,
-						"adjusted_level": 12,
-						"points": -12
+						"level": 14,
+						"adjusted_level": 14,
+						"points": -14
 					},
 					"calc": {
-						"level": 16,
+						"level": 18,
 						"rsl": "IQ-1"
 					}
 				},
@@ -7059,12 +7059,12 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -5,
-						"level": 12,
-						"adjusted_level": 12,
-						"points": -12
+						"level": 14,
+						"adjusted_level": 14,
+						"points": -14
 					},
 					"calc": {
-						"level": 16,
+						"level": 18,
 						"rsl": "IQ-1"
 					}
 				},
@@ -7134,12 +7134,12 @@
 							"qualifier": "Scientific"
 						},
 						"modifier": -3,
-						"level": 13,
-						"adjusted_level": 13,
-						"points": -13
+						"level": 15,
+						"adjusted_level": 15,
+						"points": -15
 					},
 					"calc": {
-						"level": 16,
+						"level": 18,
 						"rsl": "IQ-1"
 					}
 				},
@@ -7184,12 +7184,12 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -6,
-						"level": 11,
-						"adjusted_level": 11,
-						"points": -11
+						"level": 13,
+						"adjusted_level": 13,
+						"points": -13
 					},
 					"calc": {
-						"level": 16,
+						"level": 18,
 						"rsl": "IQ-1"
 					}
 				},
@@ -7226,12 +7226,12 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -6,
-						"level": 11,
-						"adjusted_level": 11,
-						"points": -11
+						"level": 13,
+						"adjusted_level": 13,
+						"points": -13
 					},
 					"calc": {
-						"level": 15,
+						"level": 17,
 						"rsl": "IQ-2"
 					}
 				},
@@ -7281,12 +7281,12 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -6,
-						"level": 11,
-						"adjusted_level": 11,
-						"points": -11
+						"level": 13,
+						"adjusted_level": 13,
+						"points": -13
 					},
 					"calc": {
-						"level": 17,
+						"level": 19,
 						"rsl": "IQ+0"
 					}
 				},
@@ -7400,12 +7400,12 @@
 							"compare": "is"
 						},
 						"modifier": -3,
-						"level": 13,
-						"adjusted_level": 13,
-						"points": -13
+						"level": 15,
+						"adjusted_level": 15,
+						"points": -15
 					},
 					"calc": {
-						"level": 16,
+						"level": 18,
 						"rsl": "IQ-1"
 					}
 				},
@@ -7434,12 +7434,12 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -5,
-						"level": 12,
-						"adjusted_level": 12,
-						"points": -12
+						"level": 14,
+						"adjusted_level": 14,
+						"points": -14
 					},
 					"calc": {
-						"level": 16,
+						"level": 18,
 						"rsl": "IQ-1"
 					}
 				}
@@ -7765,13 +7765,13 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -5,
-						"level": 12,
-						"adjusted_level": 12,
-						"points": 2
+						"level": 14,
+						"adjusted_level": 14,
+						"points": 8
 					},
 					"calc": {
-						"level": 12,
-						"rsl": "DX+0"
+						"level": 14,
+						"rsl": "DX+2"
 					}
 				}
 			]
@@ -7816,7 +7816,7 @@
 					],
 					"points": 1,
 					"calc": {
-						"level": 17,
+						"level": 19,
 						"rsl": "IQ+0"
 					}
 				},
@@ -7869,13 +7869,13 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -5,
-						"level": 12,
-						"adjusted_level": 12,
-						"points": 2
+						"level": 14,
+						"adjusted_level": 14,
+						"points": 8
 					},
 					"calc": {
-						"level": 12,
-						"rsl": "DX+0"
+						"level": 14,
+						"rsl": "DX+2"
 					}
 				},
 				{
@@ -7911,12 +7911,12 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -5,
-						"level": 12,
-						"adjusted_level": 12,
-						"points": -12
+						"level": 14,
+						"adjusted_level": 14,
+						"points": -14
 					},
 					"calc": {
-						"level": 16,
+						"level": 18,
 						"rsl": "IQ-1"
 					}
 				},
@@ -7974,12 +7974,12 @@
 					"defaulted_from": {
 						"type": "iq",
 						"modifier": -5,
-						"level": 12,
-						"adjusted_level": 12,
-						"points": -12
+						"level": 14,
+						"adjusted_level": 14,
+						"points": -14
 					},
 					"calc": {
-						"level": 16,
+						"level": 18,
 						"rsl": "IQ-1"
 					}
 				},
@@ -8074,7 +8074,7 @@
 					"difficulty": "iq/a",
 					"points": 1,
 					"calc": {
-						"level": 16,
+						"level": 18,
 						"rsl": "IQ-1"
 					}
 				}
@@ -8920,7 +8920,7 @@
 		}
 	],
 	"created_date": "2026-08-11T10:12:39-07:00",
-	"modified_date": "2026-12-14T17:49:01-08:00",
+	"modified_date": "2026-12-14T17:57:38-08:00",
 	"calc": {
 		"swing": "1d-2",
 		"thrust": "1d-3",
