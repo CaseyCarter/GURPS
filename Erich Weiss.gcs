@@ -5080,7 +5080,7 @@
 					"id": "t9YD1fXtjI4nt7K39",
 					"name": "Incognito Mode",
 					"local_notes": "Greater Control Energy",
-					"disabled": true,
+					"userdesc": "Active until about 20190927T23:59",
 					"switched_on": true,
 					"features": [
 						{
@@ -6393,6 +6393,131 @@
 				"points": 0,
 				"level": 2,
 				"current_level": 2
+			}
+		},
+		{
+			"id": "tVc7qLvBd8O5b-bFH",
+			"granted_by": {
+				"grantor": "t9YD1fXtjI4nt7K39",
+				"key": "t-FD1efcEYDIbnl7s",
+				"hash": "ad2d265eb5fb8c25"
+			},
+			"name": "Invisibility",
+			"reference": "B63,P56",
+			"tags": [
+				"Advantage",
+				"Exotic",
+				"Mental",
+				"Physical"
+			],
+			"modifiers": [
+				{
+					"id": "m2y8tk_nRbmuiquvR",
+					"name": "Affects Machines",
+					"reference": "B63",
+					"cost_adj": "50%"
+				},
+				{
+					"id": "mdhRp683YQMCmp6he",
+					"name": "Can Carry Objects",
+					"reference": "B63",
+					"local_notes": "Up to Heavy Encumbrance",
+					"cost_adj": "100%",
+					"disabled": true
+				},
+				{
+					"id": "mHOfo94CjH13hQgLO",
+					"name": "Can Carry Objects",
+					"reference": "B63",
+					"local_notes": "Up to Light Encumbrance",
+					"cost_adj": "20%",
+					"disabled": true
+				},
+				{
+					"id": "mC7eZZVKYdsKv1_Bj",
+					"name": "Can Carry Objects",
+					"reference": "B63",
+					"local_notes": "Up to Medium Encumbrance",
+					"cost_adj": "50%",
+					"disabled": true
+				},
+				{
+					"id": "mvGLBwlzNQYZUt8q3",
+					"name": "Can Carry Objects",
+					"reference": "B63",
+					"local_notes": "Up to No Encumbrance",
+					"cost_adj": "10%"
+				},
+				{
+					"id": "mTd5qesd9H6FZOwQK",
+					"name": "Extended",
+					"reference": "B63",
+					"local_notes": "@Type@",
+					"cost_adj": "20%",
+					"disabled": true
+				},
+				{
+					"id": "mcOmx7LfZoMbE2EPg",
+					"name": "Fringe",
+					"reference": "P56",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "mF0E2ZLEk-Ko-tFg4",
+					"name": "Machines Only",
+					"reference": "B63",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "m-esrJ95TgxGDo86P",
+					"name": "Substantial Only",
+					"reference": "B63",
+					"cost_adj": "-10%"
+				},
+				{
+					"id": "mOm0qTVko6aP0KjaT",
+					"name": "Switchable",
+					"reference": "B63",
+					"cost_adj": "10%"
+				},
+				{
+					"id": "mfmnyXHZ4rf4P4M99",
+					"name": "Usually On",
+					"reference": "B63",
+					"local_notes": "Turning visible costs 1 FP per second",
+					"cost_adj": "5%",
+					"disabled": true
+				},
+				{
+					"id": "mGh9yqG5pdKbkm7Ep",
+					"name": "Visible Reflection",
+					"reference": "B63",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "mNhH-K3YK2kEczDkc",
+					"name": "Breakable (DR 2, Machine, SM -7/-8)",
+					"cost_adj": "-30%"
+				},
+				{
+					"id": "mg5l4H4GqUaqg1DmC",
+					"name": "Can Be Stolen (QC ST or DX)",
+					"cost_adj": "-30%"
+				},
+				{
+					"id": "m9N0zni8HC6PN3ihm",
+					"name": "Visible Shadow",
+					"reference": "B63",
+					"cost_adj": "-10%",
+					"disabled": true
+				}
+			],
+			"base_points": 40,
+			"calc": {
+				"points": 0
 			}
 		}
 	],
