@@ -3504,6 +3504,42 @@
 			}
 		},
 		{
+			"id": "takDpmsG7euzBjOwi",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Thaumatology/Thaumatology - RPM Traits.adq",
+				"id": "t_c72I3_x83LCqtVP"
+			},
+			"name": "Ritual Mastery (@Ritual?@)",
+			"reference": "TRPM6",
+			"tags": [
+				"Mental",
+				"Perk",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Magery (Ritual Path)"
+						}
+					}
+				]
+			},
+			"replacements": {
+				"Ritual?": "Incognito Mode"
+			},
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "TmH1qt3UEPe5JXnIO",
 			"name": "Spell Effects",
 			"children": [
@@ -4995,6 +5031,214 @@
 									"points": 6,
 									"level": 1,
 									"current_level": 1
+								}
+							}
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "t9YD1fXtjI4nt7K39",
+					"name": "Incognito Mode",
+					"local_notes": "Greater Control Energy",
+					"disabled": true,
+					"switched_on": true,
+					"features": [
+						{
+							"type": "grant_trait",
+							"switchable": true,
+							"amount": 1,
+							"adjust": "set_level",
+							"trait": {
+								"id": "t-FD1efcEYDIbnl7s",
+								"source": {
+									"library": "richardwilkes/gcs_master_library",
+									"path": "Basic Set/Basic Set Traits.adq",
+									"id": "tjGcz8EnMEzkKbBkl"
+								},
+								"name": "Invisibility",
+								"reference": "B63,P56",
+								"tags": [
+									"Advantage",
+									"Exotic",
+									"Mental",
+									"Physical"
+								],
+								"modifiers": [
+									{
+										"id": "mz4FrA_mLJRDLDjh_",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mk6tzT7CnZtyz8HUu"
+										},
+										"name": "Affects Machines",
+										"reference": "B63",
+										"cost_adj": "50%"
+									},
+									{
+										"id": "mSCTfEcaJCqoI3D_u",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mwKFzzFRyLvMgyGGs"
+										},
+										"name": "Can Carry Objects",
+										"reference": "B63",
+										"local_notes": "Up to Heavy Encumbrance",
+										"cost_adj": "100%",
+										"disabled": true
+									},
+									{
+										"id": "mMFl3_71scvrBUQ3t",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m9yqozwrlyDU-m76c"
+										},
+										"name": "Can Carry Objects",
+										"reference": "B63",
+										"local_notes": "Up to Light Encumbrance",
+										"cost_adj": "20%",
+										"disabled": true
+									},
+									{
+										"id": "mgYnft4g8Ja28Vtj9",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mM7Z0ypKbLSaDZmMh"
+										},
+										"name": "Can Carry Objects",
+										"reference": "B63",
+										"local_notes": "Up to Medium Encumbrance",
+										"cost_adj": "50%",
+										"disabled": true
+									},
+									{
+										"id": "mC1lBbKJdlsylDh2W",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mS0uBM_xLyG8OxIky"
+										},
+										"name": "Can Carry Objects",
+										"reference": "B63",
+										"local_notes": "Up to No Encumbrance",
+										"cost_adj": "10%"
+									},
+									{
+										"id": "mfpZ1Ra4LVlxg2Vdj",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mv53GcafDQNHMg349"
+										},
+										"name": "Extended",
+										"reference": "B63",
+										"local_notes": "@Type@",
+										"cost_adj": "20%",
+										"disabled": true
+									},
+									{
+										"id": "mOHjJaoIqxWktWz3t",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "msGBgiInj5_T0ts2k"
+										},
+										"name": "Fringe",
+										"reference": "P56",
+										"cost_adj": "-10%",
+										"disabled": true
+									},
+									{
+										"id": "mRpCI496OmeCtBmGx",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "m0CwYxgMxRC2l_-_z"
+										},
+										"name": "Machines Only",
+										"reference": "B63",
+										"cost_adj": "-50%",
+										"disabled": true
+									},
+									{
+										"id": "mlIbbC6Xht8sNbaJY",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mWdcMsSnpza9OleSa"
+										},
+										"name": "Substantial Only",
+										"reference": "B63",
+										"cost_adj": "-10%"
+									},
+									{
+										"id": "matS-mcCSHOlMMHEa",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mWd9_KLXw8U1Y58gT"
+										},
+										"name": "Switchable",
+										"reference": "B63",
+										"cost_adj": "10%"
+									},
+									{
+										"id": "m1vit_BOdAR3VTR_P",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mmDRFNiSG6SuC5nvM"
+										},
+										"name": "Usually On",
+										"reference": "B63",
+										"local_notes": "Turning visible costs 1 FP per second",
+										"cost_adj": "5%",
+										"disabled": true
+									},
+									{
+										"id": "mMtAhBMmJDQc1aCmf",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mxanF76BtPuLO8DtS"
+										},
+										"name": "Visible Reflection",
+										"reference": "B63",
+										"cost_adj": "-10%",
+										"disabled": true
+									},
+									{
+										"id": "mDzpEHepZ7iRfpjd-",
+										"name": "Breakable (DR 2, Machine, SM -7/-8)",
+										"cost_adj": "-30%"
+									},
+									{
+										"id": "mgJPs7tW8qgaDmTR4",
+										"name": "Can Be Stolen (QC ST or DX)",
+										"cost_adj": "-30%"
+									},
+									{
+										"id": "mm0MeBWtHmywS5Kmr",
+										"source": {
+											"library": "richardwilkes/gcs_master_library",
+											"path": "Basic Set/Basic Set Traits.adq",
+											"id": "mDOsIpBKl8P5OXEIl"
+										},
+										"name": "Visible Shadow",
+										"reference": "B63",
+										"cost_adj": "-10%",
+										"disabled": true
+									}
+								],
+								"base_points": 40,
+								"calc": {
+									"points": 40
 								}
 							}
 						}
@@ -8640,7 +8884,7 @@
 		}
 	],
 	"created_date": "2026-08-11T10:12:39-07:00",
-	"modified_date": "2026-12-14T16:14:01-08:00",
+	"modified_date": "2026-12-14T17:49:01-08:00",
 	"calc": {
 		"swing": "1d-2",
 		"thrust": "1d-3",

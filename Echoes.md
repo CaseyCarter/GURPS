@@ -262,22 +262,21 @@ Roommate: Dan Richardson, apt# 437
     * Weight: 300 lb (3)
     * Duration: 1w (9)
 
-### WIP Spells:
-  * Incognito Mode: 3x(2+6+8+5+5+3+9) = 114
-    Imbues the target with a toggleable localized perimeter field
-    * Lesser Sense Energy (2)
-      Senses visible light incident on the perimeter
-    * Lesser Create Mind (6)
-      Relays visuals of the sensed light directly into the target's visual cortex
-    * Greater Transform Energy (8)
-      Temporarily converts photons of infra-red and visible light into magitrons as they transit the perimeter field
-    * Lesser Destroy Energy (5)
-      Dampens infra-red, visible light, and audio signals generated inside the field
-    * Lesser Control Magic (5)
-      Enables the target to toggle any of the aforementioned effects on and off
-    * Weight: 300 lb (3)
-    * Duration: 1w (9)
+  * Incognito Mode: 3x(5+40+2+3+6) = 168
+    Confers invisibility on targets in the vicinity, mediated by tech devices.
+    * Greater Control Energy (5)
+      * Altered Trait: Invisibility (40x100% = 40)
+        * Affects Machines +50%
+        * Can Carry Objects [No Encumbrance] +10%
+        * Switchable +10%
+        * Substantial Only -10%
+        * Breakable (DR 2, Machine, SM -7/-8) -30%
+        * Can Be Stolen (QC ST or DX) -30%
+    * AoE 2y (2)
+    * Weight: 300lb (3)
+    * Duration: 12h (6)
 
+### WIP Spells:
   * Intercom (TRPM45): 1x(2+3+10) = 15
     * Lesser Sense Mind (2)
     * Duration: 1 hour (3)
@@ -312,7 +311,7 @@ Roommate: Dan Richardson, apt# 437
 
 ### Active spells:
   * Plan:
-    * conditional Destress.
+    * conditional Destress?
   * Cast early in the day on 20190927:
     * Cosmic Pockets [Greater Control Crossroads]
     * Ringdown [Greater Create Energy]
