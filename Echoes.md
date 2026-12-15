@@ -15,7 +15,7 @@ Roommate: Dan Richardson, apt# 437
     * Defense industry
     * Banking
   * Office in Madison Centre floor 8 (downtown Seattle)
-  * Security provided by scary private contractors
+  * Security provided by scary private contractors (Wulf?)
 
 * Kinzie (red dress in the nightclub) gave me her number
 
